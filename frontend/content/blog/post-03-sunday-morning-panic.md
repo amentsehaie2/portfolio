@@ -15,7 +15,7 @@ readingTime: "[X] min read"
 
 # Sunday Morning Panic: Mixing Unfamiliar Consoles
 
-*The first time I stood behind a church mixer, I didn't know what a monitor was. Three years and three consoles later, here's what I've learned, including what to do when everything goes wrong in the middle of a service.*
+*"The first time I stood behind a church mixer, I didn't know what a monitor was. Three years and three consoles later, here's what I've learned, including what to do when everything goes wrong in the middle of a service."*
 
 ![A man wearing headphones and a light blue shirt adjusts the faders of an Allen & Heath Qu mixer, with two people working at laptops behind him](/images/blog/mixer-front-of-house.webp)
 *Figure 1. Behind the Allen & Heath Qu mixer.*
@@ -26,10 +26,10 @@ When I was asked to run sound for the first time, I hesitated, then said yes. Th
 
 So I called a friend. I explained what I knew and, more importantly, what I didn't. He calmly told me what to focus on and what to ignore for now:
 
-- **Gain staging:** set a healthy input level on every channel first.
-- **Faders:** where the volume of each channel should roughly sit.
-- **Basic EQ:** nothing fancy yet. He knew I wouldn't understand the details.
-- **Cables:** quarter-inch (jack), XLR, MIDI and power cables, and what a **snake** is, one thick cable that carries all the stage channels back to the mixer. I had no idea that existed.
+- **Gain staging:** Set a healthy input level on every channel first.
+- **Faders:** Where the volume of each channel should roughly sit.
+- **Basic EQ:** Nothing fancy yet. He knew I wouldn't understand the details.
+- **Cables:** Quarter-inch (jack), XLR, MIDI and power cables, and what a **snake** is, one thick cable that carries all the stage channels back to the mixer. I had no idea that existed.
 
 Then people started walking up to me during the service: *"Can you put me louder in the monitor?"* I didn't know what a monitor was. Later I called my friend again, and he explained there are two kinds of output: **front of house** (what the congregation hears) and **monitors** (separate speakers so singers and musicians can hear themselves on stage).
 
@@ -57,7 +57,7 @@ What still felt hard was the monitor mixes. I had to go through the sends channe
 
 ### The Qu-6D: a dream come true
 
-My friend later asked me to help on the sound team at his church. They had also started on an analog Behringer and then moved to an **Allen & Heath Qu-6D**. 
+My friend later asked me to help on the sound team at his church. They had also started on an analog Behringer and then moved to an [**Allen & Heath Qu-6D**](https://www.allen-heath.com/hardware/qu/qu-6-qu-6d/). 
 
 The Qu has dedicated buttons for each mix. Press one, and all the faders move to show that person's mix. I'd only ever seen motorized faders fly around in Instagram videos, so the first time I saw it in real life I couldn't believe my eyes.
 
@@ -74,7 +74,7 @@ Both churches set up from scratch every time, so a service starts long before an
 2. **Cabling.** Two other volunteers plug in the instruments, mics and the network cable between stage box and desk.
 3. **Prep the desk.** I set the gain on every channel and load template EQ curves per person and instrument, a starting point to adjust from.
 4. **Vocals, one by one.** Each singer sings solo so I can fix their channel.
-5. **Vocals together.** I listen to the harmony and for frequencies that bounce off the walls and start to ring. That ringing is the start of feedback, which is what we want to avoid (more in [INTERNAL LINK: Post 06, "Eliminating Live Vocal Feedback"]).
+5. **Vocals together.** I listen to the harmony and for frequencies that bounce off the walls and start to ring. That ringing is the start of feedback, which is what we want to avoid (more in [Eliminating Live Vocal Feedback](/blog/eliminating-live-vocal-feedback)).
 6. **Instruments, one by one.** Electric guitar, acoustic guitar, drums, and the saxophone when he plays.
 7. **Instruments together, then the full band.**
 8. **Ask the team.** After rehearsal, I ask if anyone needs anything in their monitor or in-ears, and we fix it.
@@ -116,10 +116,10 @@ And if you're teaching someone? Keep it simple, but **throw them in the deep end
 
 ## Key takeaways
 
-- **Learn the basics first:** gain, faders, basic EQ, cables, and the difference between front of house and monitors.
+- **Learn the basics first:** Gain, faders, basic EQ, cables, and the difference between front of house and monitors.
 - **Digital desks help beginners see** what EQ, gates and compression are doing.
-- **Use a fixed sound check order:** vocals solo, vocals together, instruments solo, instruments together, full band.
-- **Always have a plan B:** wired mics ready, and a way to run the service without power.
+- **Use a fixed sound check order:** Vocals solo, vocals together, instruments solo, instruments together, full band.
+- **Always have a plan B:** Wired mics ready, and a way to run the service without power.
 - **Simple setups survive problems.** Complex ones collapse into the basics anyway.
 
 ## Thrown in the deep end? Don't worry
@@ -128,8 +128,8 @@ If you've just been handed the mixer at your church, that's okay. Do your resear
 
 - **How I started at all:** [The Self-Taught Path](/blog/self-taught-path)
 - **What I learned from home recording first:** [The €150 Home Studio](/blog/budget-home-studio-recording-gear-guitarists)
-- **The other side of the stage, as the guitarist:** [INTERNAL LINK: Post 04, "First Time Playing at the Sanctuary"]
-- **Getting clean guitar tracks at home and live:** [INTERNAL LINK: Post 05, "Electric vs. Acoustic"]
-- **Stopping that ringing for good:** [INTERNAL LINK: Post 06, "Eliminating Live Vocal Feedback"]
+- **The other side of the stage, as the guitarist:** [First Time Playing at the Sanctuary](/blog/first-time-playing-worship-guitar)
+- **Getting clean guitar tracks at home and live:** [Electric vs. Acoustic](/blog/electric-vs-acoustic-clean-guitar-tracks)
+- **Stopping that ringing for good:** [Eliminating Live Vocal Feedback](/blog/eliminating-live-vocal-feedback)
 
 **[CTA BUTTON: "Next: Eliminating Live Vocal Feedback →" linking to Post 06]**

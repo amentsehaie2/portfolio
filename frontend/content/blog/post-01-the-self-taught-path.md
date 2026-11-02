@@ -15,7 +15,7 @@ readingTime: "[X] min read"
 
 # The Self-Taught Path: Why Music Production and Sanctuary Sound Matter
 
-*I never had lessons. I had a dusty guitar, a phone full of saved videos and a church that needed help.*
+*"I never had lessons. I had a dusty guitar, a phone full of saved videos and a church that needed help."*
 
 ![A guitarist in a green t-shirt playing a white electric guitar with a strap, seen from the chest down](/images/blog/guitar_3.jpg)
 *Figure 1. Playing my white Squier Stratocaster.*
@@ -26,14 +26,12 @@ In 2020, when COVID locked everyone inside, my Instagram feed slowly filled up w
 
 The funny thing is, I already had a guitar. It was an old Spanish acoustic standing in my room, and it was pure decoration. I had never really played it.
 
-One day, stuck at home with nothing to do, I asked myself a simple question: *why don't I just play it?*
+One day, stuck at home with nothing to do, I asked myself a simple question: *"Why don't I just play it?"*
 
 > So I did. And I was bad. Really bad.
 
 That old acoustic had a very high string action, which means the strings sit far above the fretboard and you have to press hard to get a clean note. It made everything harder. But looking back, it was also a hidden advantage: it built up my finger strength fast.
 
-![A dark acoustic guitar with a cutaway body, lit by a single beam of light against a black background](/images/blog/stock-acoustic-guitar.webp)
-*Photo by [Harshveen Kalsi](https://unsplash.com/photos/a-close-up-of-an-acoustic-guitar-on-a-black-background-kyCFXYIO0LA), Unsplash.*
 
 ## Learning from my phone
 
@@ -47,10 +45,10 @@ It turns out I'm not unusual. Researchers have described how young musicians are
 
 After one to two years of playing, people started noticing that I'd gotten pretty good. Then someone at my church asked if I wanted to play during the service.
 
-I hesitated. Until then I had only ever played in my bedroom, and a stage, even a small one, felt scary. I said yes anyway. And honestly? My first time didn't go as well as I'd hoped. *I'll tell that story properly in [INTERNAL LINK: Post 04, "First Time Playing at the Sanctuary"].*
+I hesitated. Until then I had only ever played in my bedroom, and a stage, even a small one, felt scary. I said yes anyway. And honestly? My first time didn't go as well as I'd hoped. *I'll tell that story properly in [First Time Playing at the Sanctuary](/blog/first-time-playing-worship-guitar).*
 
 ![A guitarist playing an electric guitar in a dark room lit with blue and purple light](/images/blog/stock-electric-guitar.webp)
-*Photo by [Angad Singh](https://unsplash.com/photos/person-playing-electric-guitar-with-blue-background-9POz8PXGWjM), Unsplash.*
+*Figure 2. Photo by [Angad Singh](https://unsplash.com/photos/person-playing-electric-guitar-with-blue-background-9POz8PXGWjM), Unsplash.*
 
 ## Then someone handed me the mixer
 
@@ -59,7 +57,7 @@ Once people knew I played guitar *and* recorded at home, they assumed I could al
 Then I stood in front of it and saw what felt like a thousand buttons. I had no idea what most of them did.
 
 ![A large digital live sound console with touchscreens, rotary knobs and faders in blue light](/images/blog/stock-live-console.webp)
-*Photo by [Ayanangshu Biswas](https://unsplash.com/photos/a-professional-audio-mixing-console-with-blue-lighting-fYheZxcB3nM), Unsplash.*
+*Figure 3. Photo by [Ayanangshu Biswas](https://unsplash.com/photos/a-professional-audio-mixing-console-with-blue-lighting-fYheZxcB3nM), Unsplash.*
 
 I learned the way I learned guitar: trial and error, plus someone showing me the basics. After that I went deeper on YouTube, watching people explain how to work more efficiently, what EQ and compression actually do, and why proper gain staging matters. *Gain staging* means setting a healthy signal level at every step of the chain, so you keep enough headroom without burying the sound in noise ([Sound On Sound explains it well here](https://www.soundonsound.com/techniques/gain-staging-your-daw-software)). Every service behind the desk made it a bit clearer. *Want the step-by-step version? Read [Sunday Morning Panic: Mixing Unfamiliar Consoles](/blog/mixing-unfamiliar-church-sound-consoles).*
 
@@ -67,10 +65,10 @@ I learned the way I learned guitar: trial and error, plus someone showing me the
 
 This is the part I think most people miss:
 
-> **the bedroom and the sanctuary are not two separate worlds.**
+> **The bedroom and the sanctuary are not two separate worlds.**
 
 ![Close-up of a mixing console with faders, mute buttons and colored lights](/images/blog/stock-mixer-faders.webp)
-*Photo by [Seungmin Yoon](https://unsplash.com/photos/close-up-of-a-professional-audio-mixing-console-with-sliders-qxx-YvGxvOk), Unsplash.*
+*Figure 4. Photo by [Seungmin Yoon](https://unsplash.com/photos/close-up-of-a-professional-audio-mixing-console-with-sliders-qxx-YvGxvOk), Unsplash.*
 
 My home setup was simple. I started with a Mooer Hornet amp with built-in effects, plugged straight into my guitar. It worked, but it never gave me the sound I was looking for. So I bought my first audio interface, the Roland Duo-Capture mk2, and started recording in [Cakewalk by BandLab](https://www.bandlab.com/products/cakewalk), a free DAW (digital audio workstation). With the interface I could use amp modelers and VST plugins and get far more sounds than my amp could give me.
 
@@ -80,13 +78,13 @@ All that messing around with EQ and levels at home meant that when I stood behin
 
 > The buttons were. The ideas weren't.
 
-*If you're building your own first setup, start with [The $150 Home Studio](/blog/budget-home-studio-recording-gear-guitarists) and [INTERNAL LINK: Post 05, "Electric vs. Acoustic: Capturing Clean Guitar Tracks"].*
+*If you're building your own first setup, start with [The €150 Home Studio](/blog/budget-home-studio-recording-gear-guitarists) and [Electric vs. Acoustic: Capturing Clean Guitar Tracks](/blog/electric-vs-acoustic-clean-guitar-tracks).*
 
 ## My take: get thrown in the deep end
 
 Here's what I believe after all this:
 
-> **people learn far more when they're thrown into the deep end than when they dabble in and out.**
+> **People learn far more when they're thrown into the deep end than when they dabble in and out.**
 
 That goes for guitar and for mixing.
 
@@ -103,10 +101,10 @@ I'm not against formal training. Some structure helps, and I wish I'd had more o
 
 This post is the "why". The rest of the blog is the "how":
 
-- **Setting up at home on a budget:** [The $150 Home Studio](/blog/budget-home-studio-recording-gear-guitarists)
+- **Setting up at home on a budget:** [The €150 Home Studio](/blog/budget-home-studio-recording-gear-guitarists)
 - **Running sound on a mixer you've never seen:** [Sunday Morning Panic](/blog/mixing-unfamiliar-church-sound-consoles)
-- **Your first time playing in church:** [INTERNAL LINK: Post 04, "First Time Playing at the Sanctuary"]
-- **Recording clean guitar at home and live:** [INTERNAL LINK: Post 05, "Electric vs. Acoustic"]
-- **Stopping feedback without ruining the vocals:** [INTERNAL LINK: Post 06, "Eliminating Live Vocal Feedback"]
+- **Your first time playing in church:** [First Time Playing at the Sanctuary](/blog/first-time-playing-worship-guitar)
+- **Recording clean guitar at home and live:** [Electric vs. Acoustic](/blog/electric-vs-acoustic-clean-guitar-tracks)
+- **Stopping feedback without ruining the vocals:** [Eliminating Live Vocal Feedback](/blog/eliminating-live-vocal-feedback)
 
 **[CTA BUTTON: "Start with the $150 Home Studio →" linking to Post 02]**

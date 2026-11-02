@@ -15,11 +15,11 @@ Feedback is the sound every church sound tech fears: a howl or a sharp ringing t
 
 I've had it happen with a worship leader on stage. I've seen her panic because of it. And I've spent a lot of Sunday mornings learning how to prevent it. This last post in the series collects everything I've learned about feedback behind the mixer: what causes it, what I do in the moment, and what we changed in our church so it happens much less.
 
-- **Who this is for:** you've just started running sound at church (or you're about to), and you want to know what to do when a vocal mic starts to howl. If you're completely new to the desk, read [Sunday Morning Panic](/blog/sunday-morning-panic) first. It covers gain staging and the basic Sunday routine this post builds on.
+- **Who this is for:** You've just started running sound at church (or you're about to), and you want to know what to do when a vocal mic starts to howl. If you're completely new to the desk, read [Sunday Morning Panic](/blog/mixing-unfamiliar-church-sound-consoles) first. It covers gain staging and the basic Sunday routine this post builds on.
 
 
 ![A photo about me playing at a gig](/images/blog/guitar_portrait_5.webp)
-*Photo by author.*
+*Figure 1. Photo by author.*
 
 ---
 
@@ -57,7 +57,7 @@ That experience taught me two things:
 
 The other big scare I've had sounded awful, but it wasn't acoustic feedback.
 
-During the service, the wireless mic channels suddenly started sounding harsh and distorted, like a voice on a phone call. Touching the XLR cables made it worse. The sound check wasn't even finished, the service had already started, and I was playing guitar *and* helping with sound. We used the prayer moment (and asked the person praying to keep going a little longer) to swap everything to wired mics and fresh XLR cables. We then mixed the rest of the service without a proper sound check. I tell the full story in [Sunday Morning Panic](/blog/sunday-morning-panic).
+During the service, the wireless mic channels suddenly started sounding harsh and distorted, like a voice on a phone call. Touching the XLR cables made it worse. The sound check wasn't even finished, the service had already started, and I was playing guitar *and* helping with sound. We used the prayer moment (and asked the person praying to keep going a little longer) to swap everything to wired mics and fresh XLR cables. We then mixed the rest of the service without a proper sound check. I tell the full story in [Sunday Morning Panic](/blog/mixing-unfamiliar-church-sound-consoles).
 
 What caused it? Honestly, we still don't know. That Sunday was the first time we used cameras connected over the network for streaming, and we haven't streamed since. It hasn't happened again either. So the streaming setup is our main suspect, but it isn't proven. 
 
@@ -72,7 +72,7 @@ Our church is big and has a lot of reverb. When the walls keep reflecting one pa
 Monitors made it worse. Floor wedges point back at the stage, right where the vocal mics are. Every wedge is a speaker aimed at a microphone.
 
 ![A singer in a yellow top sings into a handheld microphone on a dark stage, with floor monitor wedges angled toward the stage in the bottom corner](/images/blog/stock-singer-on-stage.webp)
-*Photo by [MD Duran](https://unsplash.com/photos/NaTzgXieUlo), Unsplash.*
+*Figure 2. Photo by [MD Duran](https://unsplash.com/photos/NaTzgXieUlo), Unsplash.*
 
 ---
 
@@ -154,14 +154,14 @@ Almost every feedback problem I've had comes back to gain. A singer who sings st
 
 ## Wrapping up the series
 
-This is the last of six posts. I started on a high-action Spanish acoustic during lockdown ([The Self-Taught Path](/blog/the-self-taught-path)), built a budget home studio ([The €150 Home Studio](/blog/the-150-home-studio)), got thrown in the deep end behind the mixer ([Sunday Morning Panic](/blog/sunday-morning-panic)), learned to play in a worship band ([First Time Playing at the Sanctuary](/blog/first-time-playing-at-the-sanctuary)) and figured out how to get clean guitar tones with cables instead of mics ([Electric vs. Acoustic](/blog/electric-vs-acoustic-clean-guitar-tracks)).
+This is the last of six posts. I started on a high-action Spanish acoustic during lockdown ([The Self-Taught Path](/blog/self-taught-path)), built a budget home studio ([The €150 Home Studio](/blog/budget-home-studio-recording-gear-guitarists)), got thrown in the deep end behind the mixer ([Sunday Morning Panic](/blog/mixing-unfamiliar-church-sound-consoles)), learned to play in a worship band ([First Time Playing at the Sanctuary](/blog/first-time-playing-worship-guitar)) and figured out how to get clean guitar tones with cables instead of mics ([Electric vs. Acoustic](/blog/electric-vs-acoustic-clean-guitar-tracks)).
 
 Every step had the same lesson: you learn fastest by doing it, getting it wrong, and asking *why*.
 
 ---
 
 **Keep reading:**
-- [Sunday Morning Panic](/blog/sunday-morning-panic): my full Sunday sound routine
+- [Sunday Morning Panic](/blog/mixing-unfamiliar-church-sound-consoles): my full Sunday sound routine
 - [Electric vs. Acoustic](/blog/electric-vs-acoustic-clean-guitar-tracks): why we use cables instead of mics for guitars
 - [All posts](/blog)
 

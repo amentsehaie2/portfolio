@@ -85,7 +85,7 @@ const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const Skills = () => {
   return (
-    <section id="skills" className="relative z-10 py-24 px-4 bg-dark/80 backdrop-blur-sm">
+    <section id="skills" className="relative z-10 py-24 px-4 bg-dark/90 md:bg-dark/80 md:backdrop-blur-sm">
       <div className="max-w-6xl mx-auto">
 
         {/* Heading */}

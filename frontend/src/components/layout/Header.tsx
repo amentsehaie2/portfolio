@@ -84,10 +84,10 @@ export const Header = () => {
           initial={{ y: -100 }}
           animate={{ y: 0 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
-          className={`pointer-events-auto transition-all duration-300 w-full max-w-4xl rounded-full ${
+          className={`pointer-events-auto transition-[padding,background-color,border-color,box-shadow] duration-300 w-full max-w-4xl rounded-full ${
             isScrolled 
-              ? 'py-3 backdrop-blur-md bg-[#0a0a0a]/60 border border-white/10 shadow-[0_8px_32px_rgba(0,153,255,0.1)]' 
-              : 'py-4 backdrop-blur-sm bg-[#0a0a0a]/20 border border-white/5'
+              ? 'py-3 bg-[#0a0a0a]/90 md:bg-[#0a0a0a]/60 md:backdrop-blur-md border border-white/10 shadow-[0_8px_32px_rgba(0,153,255,0.1)]' 
+              : 'py-4 bg-[#0a0a0a]/70 md:bg-[#0a0a0a]/20 md:backdrop-blur-sm border border-white/5'
           }`}
         >
           <div className="px-6 md:px-12 flex items-center justify-between relative h-12">
@@ -158,9 +158,9 @@ export const Header = () => {
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, backdropFilter: 'blur(0px)' }}
-            animate={{ opacity: 1, backdropFilter: 'blur(16px)' }}
-            exit={{ opacity: 0, backdropFilter: 'blur(0px)' }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
             className="fixed inset-0 z-40 bg-dark/95 flex flex-col items-center justify-center"
           >

@@ -17,7 +17,7 @@ That isn't a budget decision anymore. It's a choice. After years of recording in
 
 This post covers how I record electric and acoustic guitar cleanly at home, how the same gear gets into the PA at church, and why I think electric guitar is the harder one to get right.
 
-- **Who this is for:** you play guitar, you record at home on a small budget, and maybe you've started playing (or are about to play) in a church band. If you haven't read [The €150 Home Studio](/blog/the-150-home-studio) yet, start there. It explains the basic setup this post builds on.
+- **Who this is for:** You play guitar, you record at home on a small budget, and maybe you've started playing (or are about to play) in a church band. If you haven't read [The €150 Home Studio](/blog/budget-home-studio-recording-gear-guitarists) yet, start there. It explains the basic setup this post builds on.
 
 ---
 
@@ -43,7 +43,7 @@ My electric signal chain at home is now:
 
 **Guitar → GP-100 (amp model, effects, noise gate) → USB → laptop / DAW**
 
-No Focusrite, no Mooer amp, no separate amp-sim plugin. And the biggest advantage isn't the cost. It's **consistency**. The four presets I built for church (I break them down in [First Time Playing at the Sanctuary](/blog/first-time-playing-at-the-sanctuary)) are exactly the same presets I record with. What I hear in my bedroom is what the congregation hears on Sunday.
+No Focusrite, no Mooer amp, no separate amp-sim plugin. And the biggest advantage isn't the cost. It's **consistency**. The four presets I built for church (I break them down in [First Time Playing at the Sanctuary](/blog/first-time-playing-worship-guitar)) are exactly the same presets I record with. What I hear in my bedroom is what the congregation hears on Sunday.
 
 I still plug into my Focusrite Scarlett 2i2 sometimes to try amp captures from [TONE3000](https://www.tone3000.com). I treat that as a playground for inspiration, a way to hear what different amps and settings do. When it's time to actually record, I go back to the GP-100.
 
@@ -60,13 +60,13 @@ I still plug into my Focusrite Scarlett 2i2 sometimes to try amp captures from [
 Most bad recordings are decided before the first note. This is what I set up every time:
 
 1. **Tune.** Always, even if I tuned ten minutes ago.
-2. **Set the input level.** I play my loudest part and make sure the meter stays well out of the red. Gain staging works the same way at home as it does on a mixing desk, which I explain in [Sunday Morning Panic](/blog/sunday-morning-panic).
+2. **Set the input level.** I play my loudest part and make sure the meter stays well out of the red. Gain staging works the same way at home as it does on a mixing desk, which I explain in [Sunday Morning Panic](/blog/mixing-unfamiliar-church-sound-consoles).
 3. **Choose the pickup.** I mostly use the neck position or the neck-and-middle combination, and sometimes the bridge.
 4. **Turn on the noise gate.** This is the step that matters most for my guitar (see below).
 5. **Check the DAW settings.** My sample rate is 256.
 ### Why the noise gate matters with single coils
 
-The pickups I use most are single coils, and single coils hum. I explain where that hum comes from (and why it's 50 Hz here in Europe) in [The €150 Home Studio](/blog/the-150-home-studio). A noise gate solves it: it stays closed while I'm silent, so the hum disappears, and opens as soon as I play.
+The pickups I use most are single coils, and single coils hum. I explain where that hum comes from (and why it's 50 Hz here in Europe) in [The €150 Home Studio](/blog/budget-home-studio-recording-gear-guitarists). A noise gate solves it: it stays closed while I'm silent, so the hum disappears, and opens as soon as I play.
 
 I put my noise gate near the end of my chain, so my drive and amp model sound as natural as possible and the gate only removes the unwanted sound left over. One thing I learned: the gate should sit **before your delay and reverb**. Otherwise it cuts off your echo and reverb tails when it closes. [Sweetwater's guide to noise-gate placement](https://www.sweetwater.com/insync/?p=225410) gives the same advice.
 
@@ -81,7 +81,7 @@ When I got my first interface, a secondhand Roland Duo-Capture mk2, I expected c
 ---
 
 ![A dimly lit home recording desk with a wooden tabletop, headphones, two monitors, a boom-arm microphone and a warm lamp glow](/images/blog/stock-home-recording-desk.webp)
-*Photo by [Chris Lynch](https://unsplash.com/photos/a-desk-with-a-guitar-and-other-musical-equipment-20g7ZmZQLH8), Unsplash.*
+*Figure 1. Photo by [Chris Lynch](https://unsplash.com/photos/a-desk-with-a-guitar-and-other-musical-equipment-20g7ZmZQLH8), Unsplash.*
 
 ## "Red light syndrome": when you hit record and everything falls apart
 
@@ -100,7 +100,7 @@ On a Sunday the chain becomes:
 
 **Guitar → GP-100 → DI box → stage box → mixing desk**
 
-I run **mono**. It needs fewer cables and fewer channels on the desk, and in a sanctuary most listeners won't hear the stereo effects anyway. If you've never seen a stage box, I explain how a digital stage box sends every channel over one network cable in [Sunday Morning Panic](/blog/sunday-morning-panic).
+I run **mono**. It needs fewer cables and fewer channels on the desk, and in a sanctuary most listeners won't hear the stereo effects anyway. If you've never seen a stage box, I explain how a digital stage box sends every channel over one network cable in [Sunday Morning Panic](/blog/mixing-unfamiliar-church-sound-consoles).
 
 ### Acoustic guitar into the PA
 
@@ -149,7 +149,7 @@ If I could tell my younger self two things, it would be these.
 
 **2. Be curious about why your setup works.** If your acoustic only works when 48 V is on, don't just accept it: ask *why*. (The answer: the active DI needs that power to run its electronics.) Every "why" you look up makes you faster at fixing things the next time something breaks.
 
-That curiosity is the same thing that got me from a bedroom setup to running sound in church. You can read that story in [The Self-Taught Path](/blog/the-self-taught-path).
+That curiosity is the same thing that got me from a bedroom setup to running sound in church. You can read that story in [The Self-Taught Path](/blog/self-taught-path).
 
 ---
 
@@ -159,11 +159,11 @@ That curiosity is the same thing that got me from a bedroom setup to running sou
 - **My home setup and how I learned tone:** [The €150 Home Studio](/blog/budget-home-studio-recording-gear-guitarists)
 - **The view from behind the mixer:** [Sunday Morning Panic](/blog/mixing-unfamiliar-church-sound-consoles)
 - **The other side of the stage, as the guitarist:** ["First Time Playing at the Sanctuary](/blog/first-time-playing-worship-guitar)
-- **Stopping feedback without ruining the vocals:** [INTERNAL LINK: Post 06, "Eliminating Live Vocal Feedback"]
+- **Stopping feedback without ruining the vocals:** [Eliminating Live Vocal Feedback](/blog/eliminating-live-vocal-feedback)
 
 
 ![A photo about me playing at a gig](/images/blog/guitar_portrait_4.webp)
-*Photo by author.*
+*Figure 2. Photo by author.*
 
 
 ---

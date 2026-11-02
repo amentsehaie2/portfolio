@@ -27,7 +27,7 @@ export const ProjectCard = ({
   return (
     <motion.div
       whileHover={{ y: -5 }}
-      className="group relative overflow-hidden rounded-xl bg-dark-lighter border border-white/5 transition-all hover:border-primary/50 hover:shadow-[0_0_30px_rgba(0,153,255,0.15)] flex flex-col h-full cursor-pointer"
+      className="group relative overflow-hidden rounded-xl bg-dark-lighter border border-white/5 transition-[border-color,box-shadow] hover:border-primary/50 hover:shadow-[0_0_30px_rgba(0,153,255,0.15)] flex flex-col h-full cursor-pointer"
     >
       <div className="relative h-64 overflow-hidden bg-dark">
         <AnimatePresence>
@@ -44,8 +44,8 @@ export const ProjectCard = ({
           alt={title}
           loading="lazy"
           onLoad={() => setIsLoaded(true)}
-          className={`h-full w-full object-cover transition-all duration-700 group-hover:scale-110 grayscale-[50%] group-hover:grayscale-0 ${
-            isLoaded ? 'opacity-100 blur-0' : 'opacity-0 blur-md'
+          className={`h-full w-full object-cover transition-[opacity,transform,filter] duration-700 md:group-hover:scale-110 grayscale-[50%] group-hover:grayscale-0 ${
+            isLoaded ? 'opacity-100' : 'opacity-0'
           }`}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-dark-lighter to-transparent pointer-events-none" />

@@ -15,7 +15,7 @@ readingTime: "[X] min read"
 
 # First Time Playing at the Sanctuary
 
-*Playing in your bedroom and playing in a worship team are two completely different skills. I learned that the hard way. This is the story of my first sets, the feedback that changed everything, and the setup I use now.*
+*"Playing in your bedroom and playing in a worship team are two completely different skills. I learned that the hard way. This is the story of my first sets, the feedback that changed everything, and the setup I use now."*
 
 ![A man in a white polo with an in-ear monitor sits on a chair playing a white electric guitar in front of a dark blue curtain](/images/blog/guitar_portrait_1.webp)
 *Figure 1. Photo by the author.*
@@ -62,7 +62,7 @@ So I made a decision: I stepped back from the worship team for a while to work o
 
 For a few months I focused on worship guitar specifically:
 
-- **Hitting chord tones exactly when the chord changes**Instead of just copying the melody.
+- **Hitting chord tones exactly when the chord changes.** Instead of just copying the melody.
 - **Techniques for worship guitar:** Swells, palm muting, power-chord strumming.
 - **Matching the song's energy.** Upbeat songs got palm-muted downstrokes and almost no swells. Slow songs got soft swells that follow the melody.
 - **Call and response with the keyboard player** One plays a line, the other answers.
@@ -135,8 +135,8 @@ Those few presets cover almost everything I need. Someday I might upgrade to the
 - **How it all started:** [The Self-Taught Path](/blog/self-taught-path)
 - **My home setup and how I learned tone:** [The €150 Home Studio](/blog/budget-home-studio-recording-gear-guitarists)
 - **The view from behind the mixer:** [Sunday Morning Panic](/blog/mixing-unfamiliar-church-sound-consoles)
-- **Getting a clean guitar signal, live and at home:** [INTERNAL LINK: Post 05, "Electric vs. Acoustic"]
-- **Stopping feedback without ruining the vocals:** [INTERNAL LINK: Post 06, "Eliminating Live Vocal Feedback"]
+- **Getting a clean guitar signal, live and at home:** [Electric vs. Acoustic](/blog/electric-vs-acoustic-clean-guitar-tracks)
+- **Stopping feedback without ruining the vocals:** [Eliminating Live Vocal Feedback](/blog/eliminating-live-vocal-feedback)
 
 
 **[CTA BUTTON: "Next: Electric vs. Acoustic →" linking to Post 05]**

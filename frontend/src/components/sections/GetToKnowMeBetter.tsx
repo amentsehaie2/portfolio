@@ -1,17 +1,19 @@
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { FadeIn } from '../animations/FadeIn';
-import performanceImg from '../../assets/images/portait.jpg';
+import performanceImg from '../../assets/images/portait.webp';
 
 export const GetToKnowMeBetter = () => {
   return (
-    <section className="relative z-10 border-y border-white/5 bg-dark/90 px-4 py-20 backdrop-blur-sm">
+    <section className="relative z-10 border-y border-white/5 bg-dark/95 px-4 py-20 md:bg-dark/90 md:backdrop-blur-sm">
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20">
         <FadeIn direction="right">
           <div className="overflow-hidden rounded-2xl border border-white/10 shadow-[0_0_30px_rgba(0,153,255,0.1)]">
             <img
               src={performanceImg}
               alt="Amen Tsehaie playing guitar during a live performance"
+              loading="lazy"
+              decoding="async"
               className="aspect-[4/3] w-full object-cover"
             />
           </div>

@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { Github, Linkedin, Mail } from 'lucide-react';
 import { Button } from '../ui/Button';
-import profileImg from '../../assets/images/profile.jpg';
+import profileImg from '../../assets/images/profile.webp';
 
 export const Hero = () => {
   const scrollToWork = () => {
@@ -32,7 +32,7 @@ export const Hero = () => {
           className="relative mb-8"
         >
           <div className="w-40 h-40 md:w-52 md:h-52 rounded-full overflow-hidden border-4 border-primary shadow-[0_0_30px_rgba(0,153,255,0.4)] bg-dark-lighter flex items-center justify-center">
-            <img src={profileImg} alt="Amen Tsehaie" className="w-full h-full object-cover" />
+            <img src={profileImg} alt="Amen Tsehaie" decoding="async" className="w-full h-full object-cover" />
           </div>
           
           {/* Subtle pulse behind the photo */}

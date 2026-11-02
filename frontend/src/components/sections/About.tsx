@@ -24,7 +24,7 @@ export const About = () => {
   ];
 
   return (
-    <section id="about" className="relative z-10 py-24 px-4 bg-dark/80 backdrop-blur-sm">
+    <section id="about" className="relative z-10 py-24 px-4 bg-dark/90 md:bg-dark/80 md:backdrop-blur-sm">
       <div className="max-w-6xl mx-auto">
         
         <FadeIn direction="up" className="mb-16 md:mb-24 text-center md:text-left">

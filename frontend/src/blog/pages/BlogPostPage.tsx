@@ -24,7 +24,7 @@ export const BlogPostPage = () => {
   return (
     <div className="relative min-h-screen bg-dark text-white">
       <FluidBackground />
-      <div className="pointer-events-none absolute inset-0 z-[1] bg-dark/80 backdrop-blur-sm" />
+      <div className="pointer-events-none absolute inset-0 z-[1] bg-dark/85 md:bg-dark/80 md:backdrop-blur-sm" />
       <Header />
 
       <main className="relative z-10 px-4 py-32 md:px-12">

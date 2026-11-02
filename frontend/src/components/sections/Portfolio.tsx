@@ -1,6 +1,6 @@
 import { FadeIn } from '../../animations/FadeIn';
 import { ProjectCard } from '../ui/ProjectCard';
-import sonicLensImg from '../../assets/images/sonic_lens_showcase.png';
+import sonicLensImg from '../../assets/images/sonic_lens_showcase.webp';
 
 
 const SONIC_LENS_URL = 'https://github.com/amentsehaie2/sonic_lens';
