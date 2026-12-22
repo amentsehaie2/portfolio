@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink, Github } from 'lucide-react';
-import { Button } from './Button';
+import { buttonClasses, buttonMotion } from './Button';
 
 export interface ProjectCardProps {
   title: string;
@@ -27,7 +27,7 @@ export const ProjectCard = ({
   return (
     <motion.div
       whileHover={{ y: -5 }}
-      className="group relative overflow-hidden rounded-xl bg-dark-lighter border border-white/5 transition-[border-color,box-shadow] hover:border-primary/50 hover:shadow-[0_0_30px_rgba(0,153,255,0.15)] flex flex-col h-full cursor-pointer"
+      className="group relative overflow-hidden rounded-xl bg-dark-lighter border border-white/5 transition-[border-color,box-shadow] hover:border-primary/50 hover:shadow-[0_0_30px_rgba(0,153,255,0.15)] flex flex-col h-full"
     >
       <div className="relative h-64 overflow-hidden bg-dark">
         <AnimatePresence>
@@ -72,20 +72,28 @@ export const ProjectCard = ({
 
         <div className="flex gap-4 mt-auto">
           {liveUrl && (
-            <a href={liveUrl} target="_blank" rel="noopener noreferrer" className="flex-1">
-              <Button variant="primary" className="w-full gap-2">
-                <ExternalLink size={18} />
-                <span>Live Demo</span>
-              </Button>
-            </a>
+            <motion.a
+              href={liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              {...buttonMotion}
+              className={buttonClasses('primary', 'flex-1 gap-2')}
+            >
+              <ExternalLink size={18} aria-hidden="true" />
+              <span>Live Demo</span>
+            </motion.a>
           )}
           {githubUrl && (
-            <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="flex-1">
-              <Button variant="secondary" className="w-full gap-2 overflow-hidden px-2">
-                <Github size={18} className="flex-shrink-0" />
-                <span className="truncate">View Project</span>
-              </Button>
-            </a>
+            <motion.a
+              href={githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              {...buttonMotion}
+              className={buttonClasses('secondary', 'flex-1 gap-2 overflow-hidden px-2')}
+            >
+              <Github size={18} className="flex-shrink-0" aria-hidden="true" />
+              <span className="truncate">View Project</span>
+            </motion.a>
           )}
         </div>
       </div>
