@@ -1,4 +1,5 @@
 import { motion, useReducedMotion } from 'framer-motion';
+import { useInView } from 'react-intersection-observer';
 import { Github, Linkedin, Mail } from 'lucide-react';
 import { Button } from '../ui/Button';
 import { scrollBehavior } from '../../lib/motion';
@@ -9,6 +10,9 @@ const PROFILE_400 = '/images/profile-400.webp';
 
 export const Hero = () => {
   const reduceMotion = useReducedMotion();
+  // The pulse ring only runs while the hero is on screen (and not for reduced-motion users).
+  const { ref: heroRef, inView: heroInView } = useInView();
+  const pulseActive = !reduceMotion && heroInView;
 
   const scrollToWork = () => {
     const aboutSection = document.getElementById('work');
@@ -26,6 +30,7 @@ export const Hero = () => {
 
   return (
     <section
+      ref={heroRef}
       id="hero"
       className="relative min-h-screen flex flex-col items-center justify-center px-4 pt-20 pb-10 overflow-hidden z-10"
     >
@@ -55,8 +60,8 @@ export const Hero = () => {
           {/* Subtle pulse behind the photo */}
           <motion.div
             className="absolute inset-0 rounded-full border border-primary/50 z-[-1]"
-            animate={reduceMotion ? undefined : { scale: [1, 1.2, 1], opacity: [0.5, 0, 0.5] }}
-            transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
+            animate={pulseActive ? { scale: [1, 1.2, 1], opacity: [0.5, 0, 0.5] } : { scale: 1, opacity: 0.5 }}
+            transition={pulseActive ? { duration: 3, repeat: Infinity, ease: 'easeInOut' } : { duration: 0.3 }}
           />
         </motion.div>
 

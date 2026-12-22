@@ -181,6 +181,15 @@ export const FluidBackground = () => {
   const y = useTransform(scrollY, [0, 2000], [0, -300]);
   const [heavy, setHeavy] = useState(false);
   const heavySvg = useRef<SVGSVGElement>(null);
+  const [tabHidden, setTabHidden] = useState(false);
+  // Nothing is drawn in a hidden tab, so stop the animation clocks there as well as when the user paused.
+  const stopped = wavesPaused || tabHidden;
+
+  useEffect(() => {
+    const update = () => setTabHidden(document.hidden);
+    document.addEventListener('visibilitychange', update);
+    return () => document.removeEventListener('visibilitychange', update);
+  }, []);
 
   useEffect(() => {
     const mq = window.matchMedia(HEAVY_QUERY);
@@ -194,14 +203,14 @@ export const FluidBackground = () => {
   useEffect(() => {
     const svg = heavySvg.current;
     if (!svg) return;
-    if (wavesPaused) svg.pauseAnimations();
+    if (stopped) svg.pauseAnimations();
     else svg.unpauseAnimations();
-  }, [wavesPaused, heavy]);
+  }, [stopped, heavy]);
 
   return (
     <div
       className={`fixed inset-0 z-0 overflow-hidden bg-[rgb(var(--wave-bg))] pointer-events-none w-full h-full ${
-        wavesPaused ? 'waves-paused' : ''
+        stopped ? 'waves-paused' : ''
       }`}
     >
       <div className="absolute inset-0" style={{ opacity: 'var(--wave-opacity)' }}>
