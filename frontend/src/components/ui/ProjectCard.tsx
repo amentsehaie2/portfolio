@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink, Github } from 'lucide-react';
 import { buttonClasses, buttonMotion } from './Button';
+import { track } from '../../lib/track';
 
 export interface ProjectCardProps {
   title: string;
@@ -99,6 +100,7 @@ export const ProjectCard = ({
           {githubUrl && (
             <motion.a
               href={githubUrl}
+              onClick={() => track('project_click', { project_name: title, link_url: githubUrl })}
               target="_blank"
               rel="noopener noreferrer"
               {...buttonMotion}

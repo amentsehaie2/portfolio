@@ -1,5 +1,6 @@
 import { Github, Linkedin, Instagram, ArrowLeft, ArrowUp } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
+import { track } from '../../lib/track';
 import logoImage from '../../assets/images/logo2-120.webp';
 import { scrollBehavior } from '../../lib/motion';
 
@@ -38,6 +39,7 @@ export const Footer = () => {
               <a
                 key={link.id}
                 href={link.href}
+                onClick={() => track('profile_click', { platform: link.id, link_location: 'footer' })}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`${link.label} (opens in a new tab)`}

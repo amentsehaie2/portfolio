@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { motion, AnimatePresence } from 'framer-motion';
 import emailjs from '@emailjs/browser';
+import { track } from '../../lib/track';
 import { Mail, Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react';
 import { FadeIn } from '../../animations/FadeIn';
 import portretImg from '../../assets/images/portret.webp';
@@ -56,6 +57,7 @@ export const Contact = () => {
         EMAILJS_PUBLIC_KEY
       );
       setStatus('success');
+      track('generate_lead', { form_name: 'contact' });
       reset();
     } catch {
       setStatus('error');
@@ -284,6 +286,7 @@ export const Contact = () => {
                 </div>
                 <a
                   href="mailto:amentsehaie2@gmail.com"
+                  onClick={() => track('email_click', { link_location: 'contact' })}
                   className="text-white/80 hover:text-brand transition-colors duration-300 break-all"
                 >
                   amentsehaie2@gmail.com
