@@ -72,8 +72,9 @@ export const Hero = () => {
           initial="hidden"
           animate="visible"
           variants={{
-            hidden: { opacity: 0, y: 30 },
-            visible: { opacity: 1, y: 0, transition: { duration: 0.8, delay: 0.2 } },
+            // transform-only: the name is the LCP element, so it must be visible in the prerendered HTML
+            hidden: { y: 30 },
+            visible: { y: 0, transition: { duration: 0.8, delay: 0.2 } },
           }}
         >
           Amen Tsehaie
