@@ -42,7 +42,7 @@ export const BlogIndex = () => {
                 <p className="mb-6 flex-grow leading-relaxed text-white/70">{post.metaDescription}</p>
                 <Link
                   to={`/blog/${post.slug}`}
-                  className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-primary px-5 py-3 font-medium text-primary transition-all duration-300 hover:bg-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-dark"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-primary px-5 py-3 font-medium text-primary transition-all duration-300 hover:bg-primary hover:text-[#0d0d0d] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-dark"
                 >
                   Read post
                   <ArrowUpRight size={18} aria-hidden="true" />

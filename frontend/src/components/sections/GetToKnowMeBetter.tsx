@@ -30,7 +30,7 @@ export const GetToKnowMeBetter = () => {
             </p>
             <Link
               to="/blog"
-              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 font-medium text-white transition-all duration-300 hover:bg-secondary hover:shadow-[0_0_15px_rgba(0,153,255,0.5)] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-dark"
+              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 font-medium text-[#0d0d0d] transition-all duration-300 hover:bg-secondary hover:shadow-[0_0_15px_rgba(0,153,255,0.5)] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-dark"
             >
               Read my blog
               <ArrowUpRight size={18} aria-hidden="true" />

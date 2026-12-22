@@ -36,7 +36,7 @@ const CtaButton = ({ label, target }: { label: string; target: string }) => {
   return (
     <p className={`my-10 ${column}`}>
       {to ? (
-        <Link to={to} className={`${ctaClasses} border-primary bg-primary text-white hover:bg-transparent hover:text-primary`}>
+        <Link to={to} className={`${ctaClasses} border-primary bg-primary text-[#0d0d0d] hover:bg-transparent hover:text-primary`}>
           {label}
         </Link>
       ) : (

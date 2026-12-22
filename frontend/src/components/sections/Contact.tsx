@@ -217,7 +217,7 @@ export const Contact = () => {
                   <button
                     type="submit"
                     disabled={status === 'loading'}
-                    className="w-full flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 disabled:opacity-60 disabled:cursor-not-allowed text-white font-medium rounded-lg px-6 py-3.5 transition-all duration-300 hover:shadow-[0_0_24px_rgba(0,153,255,0.4)] hover:scale-[1.02] active:scale-100"
+                    className="w-full flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 disabled:opacity-60 disabled:cursor-not-allowed text-[#0d0d0d] font-medium rounded-lg px-6 py-3.5 transition-all duration-300 hover:shadow-[0_0_24px_rgba(0,153,255,0.4)] hover:scale-[1.02] active:scale-100"
                   >
                     {status === 'loading' ? (
                       <>
