@@ -62,7 +62,7 @@ export const About = () => {
                     {value.icon}
                   </div>
                   <div>
-                    <h4 className="text-xl font-medium text-white/90 mb-2">{value.title}</h4>
+                    <h3 className="text-xl font-medium text-white/90 mb-2">{value.title}</h3>
                     <p className="text-white/60 text-sm leading-relaxed">{value.description}</p>
                   </div>
                 </div>
