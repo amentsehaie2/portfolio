@@ -62,7 +62,7 @@ export const Contact = () => {
   };
 
   const inputBase =
-    'w-full bg-[#1a1a1a] border rounded-lg px-4 py-3 text-white placeholder-white/30 outline-none transition-all duration-300 focus:ring-1';
+    'w-full bg-[#1a1a1a] border rounded-lg px-4 py-3 text-white placeholder-white/60 outline-none transition-all duration-300 focus:ring-1';
   const inputNormal = `${inputBase} border-white/10 focus:border-primary focus:ring-primary/30`;
   const inputError  = `${inputBase} border-red-500/70 focus:border-red-500 focus:ring-red-500/20`;
 
@@ -169,7 +169,7 @@ export const Contact = () => {
                   {/* Phone (optional) */}
                   <div>
                     <label className="block text-sm text-white/60 mb-1.5" htmlFor="contact-phone">
-                      Phone <span className="text-white/30 text-xs">(optional)</span>
+                      Phone <span className="text-white/60 text-xs">(optional)</span>
                     </label>
                     <input
                       id="contact-phone"

@@ -104,7 +104,7 @@ export const Skills = () => {
             <FadeIn key={category.id} delay={catIndex * 0.1} direction="up">
               <div>
                 {/* Category Label */}
-                <p className="text-xs uppercase tracking-widest text-white/40 font-semibold mb-5">
+                <p className="text-xs uppercase tracking-widest text-white/60 font-semibold mb-5">
                   {category.title}
                 </p>
 

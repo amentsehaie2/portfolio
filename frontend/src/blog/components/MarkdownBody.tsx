@@ -44,7 +44,7 @@ const CtaButton = ({ label, target }: { label: string; target: string }) => {
           role="link"
           aria-disabled="true"
           title="This post is not published yet"
-          className={`${ctaClasses} cursor-not-allowed border-white/20 text-white/40`}
+          className={`${ctaClasses} cursor-not-allowed border-white/20 text-white/60`}
         >
           {label}
         </span>

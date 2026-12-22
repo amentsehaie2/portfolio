@@ -51,14 +51,14 @@ export const Footer = () => {
 
         {/* Bottom row */}
         <div className="mt-8 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-white/30 text-center">
+          <p className="text-xs text-white/60 text-center">
             Copyright © 2026 Amen Tsehaie - All rights reserved.
           </p>
           {isBlogPage ? (
             <Link
               to="/"
               aria-label="Back to home"
-              className="flex items-center gap-2 text-xs text-white/30 hover:text-primary transition-colors duration-300 group"
+              className="flex items-center gap-2 text-xs text-white/60 hover:text-primary transition-colors duration-300 group"
             >
               <ArrowLeft size={14} className="group-hover:-translate-x-0.5 transition-transform duration-300" />
               Back to home
@@ -67,7 +67,7 @@ export const Footer = () => {
             <button
               onClick={scrollToTop}
               aria-label="Back to top"
-              className="flex items-center gap-2 text-xs text-white/30 hover:text-primary transition-colors duration-300 group"
+              className="flex items-center gap-2 text-xs text-white/60 hover:text-primary transition-colors duration-300 group"
             >
               <ArrowUp size={14} className="group-hover:-translate-y-0.5 transition-transform duration-300" />
               Back to top
