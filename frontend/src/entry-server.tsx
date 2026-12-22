@@ -2,7 +2,10 @@ import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom';
 import { AppRoutes } from './app/Router';
 import { getAllPosts } from './blog/lib/posts';
-import { blogIndexSeo, notFoundSeo, postSeo, seoToHtml, SITE_URL, type SeoData } from './blog/lib/seo';
+import { blogIndexSeo, DEFAULT_TITLE, notFoundSeo, postSeo, seoToHtml, SITE_URL, type SeoData } from './blog/lib/seo';
+
+const HOME_DESCRIPTION =
+  'Software engineer Amen Tsehaie builds functional, intuitive and performant web apps in React, TypeScript, C# and Python. See my projects or get in touch.';
 
 export interface PrerenderRoute {
   /** Route path, or '/404' for the not-found page */
@@ -22,6 +25,14 @@ const render = (url: string) =>
 export const getPrerenderRoutes = (): PrerenderRoute[] => {
   const posts = getAllPosts();
   const routes: PrerenderRoute[] = [];
+
+  // The home page keeps the head tags from index.html, so it has no generated headHtml.
+  routes.push({
+    path: '/',
+    seo: { title: DEFAULT_TITLE, description: HOME_DESCRIPTION, canonical: `${SITE_URL}/`, type: 'website', jsonLd: [] },
+    html: render('/'),
+    headHtml: '',
+  });
 
   const blogSeo = blogIndexSeo();
   routes.push({

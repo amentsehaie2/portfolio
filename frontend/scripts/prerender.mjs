@@ -1,4 +1,4 @@
-// Post-build step: writes static HTML for /blog, every post and the 404 page, plus sitemap.xml.
+// Post-build step: writes static HTML for the home page, /blog, every post and the 404 page, plus sitemap.xml.
 // Run after `vite build` (client) and `vite build --ssr src/entry-server.tsx --outDir dist-ssr`.
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -22,11 +22,14 @@ for (const route of routes) {
   const h1Count = (route.html.match(/<h1[\s>]/g) ?? []).length;
   if (h1Count !== 1) warn(`${route.path}: expected exactly one <h1>, found ${h1Count}`);
 
-  // The home page's description, canonical and social tags live in index.html; these routes have their own.
-  let page = template
-    .replace(/[ \t]*<!-- seo:home:start[\s\S]*?<!-- seo:home:end -->\r?\n?/, '')
-    .replace(/<title>[\s\S]*?<\/title>/, route.headHtml)
-    .replace('<div id="root"></div>', () => `<div id="root">${route.html}</div>`);
+  const isHome = route.path === '/';
+  // The home page keeps the description, canonical and social tags from index.html; the other routes have their own.
+  let page = isHome
+    ? template
+    : template
+        .replace(/[ \t]*<!-- seo:home:start[\s\S]*?<!-- seo:home:end -->\r?\n?/, '')
+        .replace(/<title>[\s\S]*?<\/title>/, route.headHtml);
+  page = page.replace('<div id="root"></div>', () => `<div id="root">${route.html}</div>`);
   if (page === template) throw new Error(`Template markers not found for ${route.path}`);
 
   const file = route.path === '/404' ? path.join(dist, '404.html') : path.join(dist, route.path, 'index.html');
@@ -37,7 +40,7 @@ for (const route of routes) {
 
 const urls = [
   { loc: `${siteUrl}/` },
-  ...routes.filter((r) => r.path !== '/404').map((r) => ({ loc: `${siteUrl}${r.path}` })),
+  ...routes.filter((r) => r.path !== '/404' && r.path !== '/').map((r) => ({ loc: `${siteUrl}${r.path}` })),
 ];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
