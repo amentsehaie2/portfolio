@@ -38,6 +38,8 @@ for (const route of routes) {
   console.log(`prerendered ${route.path}`);
 }
 
+// No per-post dates exist in the content, so every URL gets the build date.
+const lastmod = new Date().toISOString().slice(0, 10);
 const urls = [
   { loc: `${siteUrl}/` },
   ...routes.filter((r) => r.path !== '/404' && r.path !== '/').map((r) => ({ loc: `${siteUrl}${r.path}` })),
@@ -45,7 +47,7 @@ const urls = [
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls
-  .map((u) => `  <url>\n    <loc>${u.loc}</loc>\n  </url>`)
+  .map((u) => `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n  </url>`)
   .join('\n')}
 </urlset>
 `;
