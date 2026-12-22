@@ -3,7 +3,7 @@ import type { BlogPost } from '../types';
 export const SITE_URL = 'https://amentsehaie.vercel.app';
 export const AUTHOR_NAME = 'Amen Tsehaie';
 export const BLOG_NAME = 'The Self-Taught Audio Lab';
-export const DEFAULT_TITLE = 'Amen Tsehaie | Portfolio';
+export const DEFAULT_TITLE = 'Amen Tsehaie | Software Engineer Portfolio';
 
 export interface SeoData {
   title: string;

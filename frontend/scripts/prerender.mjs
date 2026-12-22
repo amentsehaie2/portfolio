@@ -22,7 +22,9 @@ for (const route of routes) {
   const h1Count = (route.html.match(/<h1[\s>]/g) ?? []).length;
   if (h1Count !== 1) warn(`${route.path}: expected exactly one <h1>, found ${h1Count}`);
 
+  // The home page's description, canonical and social tags live in index.html; these routes have their own.
   let page = template
+    .replace(/[ \t]*<!-- seo:home:start[\s\S]*?<!-- seo:home:end -->\r?\n?/, '')
     .replace(/<title>[\s\S]*?<\/title>/, route.headHtml)
     .replace('<div id="root"></div>', () => `<div id="root">${route.html}</div>`);
   if (page === template) throw new Error(`Template markers not found for ${route.path}`);
