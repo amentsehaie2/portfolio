@@ -88,16 +88,16 @@
 /* Lite fluid background (phones and touch devices): each blurred layer is rasterised once and only
    its transform animates, so it runs on the compositor instead of re-blurring every frame. */
 @keyframes wave-drift-a {
-  from { transform: translate3d(-3%, 0, 0) scaleY(1); }
-  to { transform: translate3d(3%, -2%, 0) scaleY(1.08); }
+  from { transform: translate3d(-10%, 2%, 0) scale3d(1, 0.9, 1) skewX(-5deg); }
+  to { transform: translate3d(10%, -5%, 0) scale3d(1, 1.25, 1) skewX(5deg); }
 }
 @keyframes wave-drift-b {
-  from { transform: translate3d(3%, -1%, 0) scaleY(1.06); }
-  to { transform: translate3d(-3%, 2%, 0) scaleY(0.94); }
+  from { transform: translate3d(11%, -4%, 0) scale3d(1, 1.2, 1) skewX(5deg); }
+  to { transform: translate3d(-11%, 5%, 0) scale3d(1, 0.85, 1) skewX(-5deg); }
 }
 @keyframes wave-drift-c {
-  from { transform: translate3d(-2%, 2%, 0) scaleY(0.96); }
-  to { transform: translate3d(4%, -2%, 0) scaleY(1.1); }
+  from { transform: translate3d(-8%, 5%, 0) scale3d(1, 0.88, 1) skewX(4deg); }
+  to { transform: translate3d(12%, -5%, 0) scale3d(1, 1.3, 1) skewX(-4deg); }
 }
 .wave-lite {
   will-change: transform;
