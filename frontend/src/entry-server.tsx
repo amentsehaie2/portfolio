@@ -1,4 +1,6 @@
-import { renderToString } from 'react-dom/server';
+/// <reference types="node" />
+import { Writable } from 'node:stream';
+import { renderToPipeableStream } from 'react-dom/server';
 import { StaticRouter } from 'react-router-dom';
 import { AppRoutes } from './app/Router';
 import { getAllPosts } from './blog/lib/posts';
@@ -15,14 +17,32 @@ export interface PrerenderRoute {
   headHtml: string;
 }
 
+// renderToString cannot wait for React.lazy chunks; the pipeable stream can (onAllReady).
 const render = (url: string) =>
-  renderToString(
-    <StaticRouter location={url}>
-      <AppRoutes />
-    </StaticRouter>,
-  );
+  new Promise<string>((resolve, reject) => {
+    let html = '';
+    const sink = new Writable({
+      write(chunk, _encoding, callback) {
+        html += chunk.toString();
+        callback();
+      },
+    });
+    sink.on('finish', () => resolve(html));
+    const { pipe } = renderToPipeableStream(
+      <StaticRouter location={url}>
+        <AppRoutes />
+      </StaticRouter>,
+      {
+        // Never outline completed Suspense boundaries into hidden streamed segments: the HTML must be static and complete.
+        progressiveChunkSize: Number.MAX_SAFE_INTEGER,
+        onAllReady: () => pipe(sink),
+        onShellError: reject,
+        onError: reject,
+      },
+    );
+  });
 
-export const getPrerenderRoutes = (): PrerenderRoute[] => {
+export const getPrerenderRoutes = async (): Promise<PrerenderRoute[]> => {
   const posts = getAllPosts();
   const routes: PrerenderRoute[] = [];
 
@@ -30,7 +50,7 @@ export const getPrerenderRoutes = (): PrerenderRoute[] => {
   routes.push({
     path: '/',
     seo: { title: DEFAULT_TITLE, description: HOME_DESCRIPTION, canonical: `${SITE_URL}/`, type: 'website', jsonLd: [] },
-    html: render('/'),
+    html: await render('/'),
     headHtml: '',
   });
 
@@ -38,7 +58,7 @@ export const getPrerenderRoutes = (): PrerenderRoute[] => {
   routes.push({
     path: '/blog',
     seo: blogSeo,
-    html: render('/blog'),
+    html: await render('/blog'),
     headHtml: seoToHtml(blogSeo),
   });
 
@@ -47,13 +67,13 @@ export const getPrerenderRoutes = (): PrerenderRoute[] => {
     routes.push({
       path: `/blog/${post.slug}`,
       seo,
-      html: render(`/blog/${post.slug}`),
+      html: await render(`/blog/${post.slug}`),
       headHtml: seoToHtml(seo),
     });
   }
 
   const nf = notFoundSeo();
-  routes.push({ path: '/404', seo: nf, html: render('/blog/page-not-found'), headHtml: seoToHtml(nf) });
+  routes.push({ path: '/404', seo: nf, html: await render('/blog/page-not-found'), headHtml: seoToHtml(nf) });
 
   return routes;
 };

@@ -11,7 +11,7 @@ const ssrDir = path.join(root, 'dist-ssr');
 const { getPrerenderRoutes, siteUrl } = await import(pathToFileURL(path.join(ssrDir, 'entry-server.js')).href);
 
 const template = await readFile(path.join(dist, 'index.html'), 'utf8');
-const routes = getPrerenderRoutes();
+const routes = await getPrerenderRoutes();
 
 const warn = (message) => console.warn(`  WARN ${message}`);
 
@@ -29,7 +29,10 @@ for (const route of routes) {
     : template
         .replace(/[ \t]*<!-- seo:home:start[\s\S]*?<!-- seo:home:end -->\r?\n?/, '')
         .replace(/<title>[\s\S]*?<\/title>/, route.headHtml);
-  page = page.replace('<div id="root"></div>', () => `<div id="root">${route.html}</div>`);
+  // 404.html is served for any unknown URL, so its content can never match what the router renders on the client.
+  // The marker tells main.tsx to render it fresh instead of hydrating.
+  const rootAttrs = route.path === '/404' ? ' data-static-404' : '';
+  page = page.replace('<div id="root"></div>', () => `<div id="root"${rootAttrs}>${route.html}</div>`);
   if (page === template) throw new Error(`Template markers not found for ${route.path}`);
 
   const file = route.path === '/404' ? path.join(dist, '404.html') : path.join(dist, route.path, 'index.html');

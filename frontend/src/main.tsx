@@ -10,8 +10,9 @@ const app = (
   </StrictMode>
 )
 
-// Blog routes are prerendered at build time; the home page ships an empty root.
-if (container.hasChildNodes()) {
+// The home page and blog routes are prerendered at build time and hydrated. 404.html is served for any unknown
+// URL, so it is rendered fresh on the client instead.
+if (container.hasChildNodes() && !container.hasAttribute('data-static-404')) {
   hydrateRoot(container, app)
 } else {
   createRoot(container).render(app)

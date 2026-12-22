@@ -1,14 +1,19 @@
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
 import { FluidBackground } from './components/ui/FluidBackground';
 import { Hero } from './components/sections/Hero';
-import { About } from './components/sections/About';
-import { GetToKnowMeBetter } from './components/sections/GetToKnowMeBetter';
-import { Portfolio } from './components/sections/Portfolio';
-import { Skills } from './components/sections/Skills';
-import { Contact } from './components/sections/Contact';
 import { ScrollProgress } from './components/ui/ScrollProgress';
+
+// Below-the-fold sections are separate chunks. Prerendering waits for them, so their HTML is still in the page,
+// and the browser hydrates each one when its chunk has loaded.
+const About = lazy(() => import('./components/sections/About').then((m) => ({ default: m.About })));
+const GetToKnowMeBetter = lazy(() =>
+  import('./components/sections/GetToKnowMeBetter').then((m) => ({ default: m.GetToKnowMeBetter })),
+);
+const Portfolio = lazy(() => import('./components/sections/Portfolio').then((m) => ({ default: m.Portfolio })));
+const Skills = lazy(() => import('./components/sections/Skills').then((m) => ({ default: m.Skills })));
+const Contact = lazy(() => import('./components/sections/Contact').then((m) => ({ default: m.Contact })));
 
 function App() {
   useEffect(() => {
@@ -32,11 +37,13 @@ function App() {
 
       <main id="main" tabIndex={-1} className="relative z-10 focus:outline-none">
         <Hero />
-        <About />
-        <GetToKnowMeBetter />
-        <Portfolio />
-        <Skills />
-        <Contact />
+        <Suspense fallback={null}>
+          <About />
+          <GetToKnowMeBetter />
+          <Portfolio />
+          <Skills />
+          <Contact />
+        </Suspense>
       </main>
 
       <Footer />
