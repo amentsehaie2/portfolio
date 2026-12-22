@@ -8,6 +8,11 @@ export interface ProjectCardProps {
   description: string;
   tags: string[];
   imageUrl: string;
+  imageSrcSet?: string;
+  imageSizes?: string;
+  /** Intrinsic size of `imageUrl`, so the browser can reserve space before the image loads. */
+  imageWidth: number;
+  imageHeight: number;
   liveUrl?: string;
   githubUrl?: string;
   outcomes?: string;
@@ -18,6 +23,10 @@ export const ProjectCard = ({
   description,
   tags,
   imageUrl,
+  imageSrcSet,
+  imageSizes,
+  imageWidth,
+  imageHeight,
   liveUrl,
   githubUrl,
   outcomes,
@@ -41,6 +50,10 @@ export const ProjectCard = ({
         </AnimatePresence>
         <img
           src={imageUrl}
+          srcSet={imageSrcSet}
+          sizes={imageSizes}
+          width={imageWidth}
+          height={imageHeight}
           alt={title}
           loading="lazy"
           onLoad={() => setIsLoaded(true)}

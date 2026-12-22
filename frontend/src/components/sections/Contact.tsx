@@ -5,6 +5,7 @@ import emailjs from '@emailjs/browser';
 import { Mail, Send, CheckCircle, AlertCircle, Loader2 } from 'lucide-react';
 import { FadeIn } from '../../animations/FadeIn';
 import portretImg from '../../assets/images/portret.webp';
+import portretImg640 from '../../assets/images/portret-640.webp';
 
 
 // ─── EmailJS Configuration ────────────────────────────────────────────────────
@@ -246,7 +247,17 @@ export const Contact = () => {
                 whileHover={{ scale: 1.02 }}
                 transition={{ duration: 0.3 }}
               >
-                <img src={portretImg} alt="Amen Tsehaie" loading="lazy" decoding="async" className="w-full h-auto object-cover" />
+                <img
+                  src={portretImg}
+                  srcSet={`${portretImg640} 640w, ${portretImg} 1000w`}
+                  sizes="(min-width: 1024px) 512px, (min-width: 448px) 448px, calc(100vw - 32px)"
+                  width={1000}
+                  height={504}
+                  alt="Amen Tsehaie"
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-auto object-cover"
+                />
               </motion.div>
 
               {/* Intro text */}

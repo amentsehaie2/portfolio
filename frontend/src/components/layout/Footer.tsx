@@ -1,6 +1,6 @@
 import { Github, Linkedin, Instagram, ArrowLeft, ArrowUp } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
-import logoImage from '../../assets/images/logo2.png';
+import logoImage from '../../assets/images/logo2-120.webp';
 import { scrollBehavior } from '../../lib/motion';
 
 
@@ -29,7 +29,7 @@ export const Footer = () => {
 
           {/* Logo */}
           <div className="flex items-center justify-center w-12 h-12 rounded-[10px] bg-transparent select-none flex-shrink-0">
-            <img src={logoImage} alt="Amen Tsehaie logo" className="theme-logo w-10 h-10 object-contain scale-[1.38] drop-shadow-[0_0_14px_rgba(255,255,255,0.18)]" />
+            <img src={logoImage} alt="Amen Tsehaie logo" width={120} height={74} className="theme-logo w-10 h-10 object-contain scale-[1.38] drop-shadow-[0_0_14px_rgba(255,255,255,0.18)]" />
           </div>
 
           {/* Social icons */}

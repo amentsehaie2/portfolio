@@ -1,8 +1,11 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { Github, Linkedin, Mail } from 'lucide-react';
 import { Button } from '../ui/Button';
-import profileImg from '../../assets/images/profile.webp';
 import { scrollBehavior } from '../../lib/motion';
+
+// Fixed-name copies in /public so index.html can preload the same file (see task 3.1).
+const PROFILE_320 = '/images/profile-320.webp';
+const PROFILE_400 = '/images/profile-400.webp';
 
 export const Hero = () => {
   const reduceMotion = useReducedMotion();
@@ -35,7 +38,16 @@ export const Hero = () => {
           className="relative mb-8"
         >
           <div className="w-40 h-40 md:w-52 md:h-52 rounded-full overflow-hidden border-4 border-primary shadow-[0_0_30px_rgba(0,153,255,0.4)] bg-dark-lighter flex items-center justify-center">
-            <img src={profileImg} alt="Amen Tsehaie" decoding="async" className="w-full h-full object-cover" />
+            <img
+              src={PROFILE_400}
+              srcSet={`${PROFILE_320} 320w, ${PROFILE_400} 400w`}
+              sizes="(max-width: 767px) 160px, 208px"
+              width={400}
+              height={400}
+              alt="Amen Tsehaie"
+              decoding="async"
+              className="w-full h-full object-cover"
+            />
           </div>
           
           {/* Subtle pulse behind the photo */}

@@ -1,7 +1,8 @@
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { FadeIn } from '../animations/FadeIn';
-import performanceImg from '../../assets/images/portait.webp';
+import performanceImg800 from '../../assets/images/portait-800.webp';
+import performanceImg1200 from '../../assets/images/portait-1200.webp';
 
 export const GetToKnowMeBetter = () => {
   return (
@@ -10,7 +11,11 @@ export const GetToKnowMeBetter = () => {
         <FadeIn direction="right">
           <div className="overflow-hidden rounded-2xl border border-white/10 shadow-[0_0_30px_rgba(0,153,255,0.1)]">
             <img
-              src={performanceImg}
+              src={performanceImg1200}
+              srcSet={`${performanceImg800} 800w, ${performanceImg1200} 1200w`}
+              sizes="(min-width: 1152px) 560px, (min-width: 1024px) 45vw, calc(100vw - 32px)"
+              width={1200}
+              height={800}
               alt="Amen Tsehaie playing guitar during a live performance"
               loading="lazy"
               decoding="async"

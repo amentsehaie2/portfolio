@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import logoImage from '../../assets/images/logo2.png';
+import logoImage from '../../assets/images/logo2-120.webp';
 import { scrollBehavior } from '../../lib/motion';
 import { SiteControls } from '../ui/SiteControls';
 
@@ -114,7 +114,7 @@ export const Header = () => {
               className="md:hidden flex items-center justify-center w-11 h-11 rounded-lg bg-transparent"
               aria-label="Home"
             >
-              <img src={logoImage} alt="Amen Tsehaie logo" className="theme-logo w-9 h-9 object-contain scale-[1.38] drop-shadow-[0_0_12px_rgba(255,255,255,0.18)]" />
+              <img src={logoImage} alt="Amen Tsehaie logo" width={120} height={74} className="theme-logo w-9 h-9 object-contain scale-[1.38] drop-shadow-[0_0_12px_rgba(255,255,255,0.18)]" />
             </a>
             
             {/* Desktop Left Nav */}
@@ -139,7 +139,7 @@ export const Header = () => {
               className="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 items-center justify-center w-14 h-14 rounded-[14px] bg-transparent hover:scale-110 transition-transform duration-300"
               aria-label="Home"
             >
-              <img src={logoImage} alt="Amen Tsehaie logo" className="theme-logo w-11 h-11 object-contain scale-[1.38] drop-shadow-[0_0_14px_rgba(255,255,255,0.18)]" />
+              <img src={logoImage} alt="Amen Tsehaie logo" width={120} height={74} className="theme-logo w-11 h-11 object-contain scale-[1.38] drop-shadow-[0_0_14px_rgba(255,255,255,0.18)]" />
             </a>
 
             {/* Desktop Right Nav */}
