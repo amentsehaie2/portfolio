@@ -4,9 +4,9 @@ import logoImage from '../../assets/images/logo2.png';
 
 
 const SOCIAL_LINKS = [
-  { id: 'linkedin',  href: 'https://www.linkedin.com/in/amen-tsehaie-158a80274/', icon: <Linkedin size={18} />,  label: 'LinkedIn'  },
-  { id: 'github',    href: 'https://github.com/amentsehaie2',                     icon: <Github size={18} />,    label: 'GitHub'    },
-  { id: 'instagram', href: 'https://www.instagram.com/amenino.2/',                                                   icon: <Instagram size={18} />, label: 'Instagram' },
+  { id: 'linkedin',  href: 'https://www.linkedin.com/in/amen-tsehaie-158a80274/', icon: <Linkedin size={18} aria-hidden="true" />,  label: 'LinkedIn profile'  },
+  { id: 'github',    href: 'https://github.com/amentsehaie2',                     icon: <Github size={18} aria-hidden="true" />,    label: 'GitHub profile'    },
+  { id: 'instagram', href: 'https://www.instagram.com/amenino.2/',                                                   icon: <Instagram size={18} aria-hidden="true" />, label: 'Instagram profile' },
 ];
 
 
@@ -39,7 +39,7 @@ export const Footer = () => {
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={link.label}
+                aria-label={`${link.label} (opens in a new tab)`}
                 className="flex items-center justify-center w-9 h-9 rounded-full bg-white/5 border border-white/10 text-white/50 hover:bg-primary/10 hover:border-primary/30 hover:text-primary transition-all duration-300"
               >
                 {link.icon}
@@ -60,7 +60,7 @@ export const Footer = () => {
               aria-label="Back to home"
               className="flex items-center gap-2 text-xs text-white/60 hover:text-primary transition-colors duration-300 group"
             >
-              <ArrowLeft size={14} className="group-hover:-translate-x-0.5 transition-transform duration-300" />
+              <ArrowLeft size={14} aria-hidden="true" className="group-hover:-translate-x-0.5 transition-transform duration-300" />
               Back to home
             </Link>
           ) : (
@@ -69,7 +69,7 @@ export const Footer = () => {
               aria-label="Back to top"
               className="flex items-center gap-2 text-xs text-white/60 hover:text-primary transition-colors duration-300 group"
             >
-              <ArrowUp size={14} className="group-hover:-translate-y-0.5 transition-transform duration-300" />
+              <ArrowUp size={14} aria-hidden="true" className="group-hover:-translate-y-0.5 transition-transform duration-300" />
               Back to top
             </button>
           )}
