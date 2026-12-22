@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import logoImage from '../../assets/images/logo2.png';
+import { scrollBehavior } from '../../lib/motion';
 
 const LEFT_LINKS = [
   { name: 'About', href: '#about' },
@@ -62,7 +63,7 @@ export const Header = () => {
       if (href === '#home' || href === '#hero') {
         window.scrollTo({
           top: 0,
-          behavior: 'smooth'
+          behavior: scrollBehavior()
         });
         return;
       }
@@ -72,7 +73,7 @@ export const Header = () => {
         const offsetTop = element.getBoundingClientRect().top + window.scrollY - 100;
         window.scrollTo({
           top: offsetTop,
-          behavior: 'smooth'
+          behavior: scrollBehavior()
         });
       }
     }, mobileMenuOpen ? 300 : 0);
@@ -87,7 +88,7 @@ export const Header = () => {
       return;
     }
 
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: scrollBehavior() });
   };
 
   return (

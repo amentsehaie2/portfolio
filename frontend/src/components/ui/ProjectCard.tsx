@@ -35,7 +35,7 @@ export const ProjectCard = ({
             <motion.div
               initial={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              className="absolute inset-0 bg-white/5 animate-pulse"
+              className="absolute inset-0 bg-white/5 motion-safe:animate-pulse"
             />
           )}
         </AnimatePresence>

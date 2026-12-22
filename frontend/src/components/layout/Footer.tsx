@@ -1,6 +1,7 @@
 import { Github, Linkedin, Instagram, ArrowLeft, ArrowUp } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import logoImage from '../../assets/images/logo2.png';
+import { scrollBehavior } from '../../lib/motion';
 
 
 const SOCIAL_LINKS = [
@@ -10,7 +11,7 @@ const SOCIAL_LINKS = [
 ];
 
 
-const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+const scrollToTop = () => window.scrollTo({ top: 0, behavior: scrollBehavior() });
 
 export const Footer = () => {
   const location = useLocation();

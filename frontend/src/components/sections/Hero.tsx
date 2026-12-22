@@ -1,20 +1,23 @@
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { Github, Linkedin, Mail } from 'lucide-react';
 import { Button } from '../ui/Button';
 import profileImg from '../../assets/images/profile.webp';
+import { scrollBehavior } from '../../lib/motion';
 
 export const Hero = () => {
+  const reduceMotion = useReducedMotion();
+
   const scrollToWork = () => {
     const aboutSection = document.getElementById('work');
     if (aboutSection) {
-      aboutSection.scrollIntoView({ behavior: 'smooth' });
+      aboutSection.scrollIntoView({ behavior: scrollBehavior() });
     }
   };
 
   const scrollToContact = () => {
     const contactSection = document.getElementById('contact');
     if (contactSection) {
-      contactSection.scrollIntoView({ behavior: 'smooth' });
+      contactSection.scrollIntoView({ behavior: scrollBehavior() });
     }
   };
 
@@ -38,7 +41,7 @@ export const Hero = () => {
           {/* Subtle pulse behind the photo */}
           <motion.div
             className="absolute inset-0 rounded-full border border-primary/50 z-[-1]"
-            animate={{ scale: [1, 1.2, 1], opacity: [0.5, 0, 0.5] }}
+            animate={reduceMotion ? undefined : { scale: [1, 1.2, 1], opacity: [0.5, 0, 0.5] }}
             transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
           />
         </motion.div>
