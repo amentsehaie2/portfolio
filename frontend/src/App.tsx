@@ -20,11 +20,17 @@ function App() {
 
   return (
     <div className="relative min-h-screen bg-dark text-white font-sans selection:bg-primary/30">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:font-medium focus:text-[#0d0d0d] focus:outline-none focus:ring-2 focus:ring-white"
+      >
+        Skip to content
+      </a>
     <ScrollProgress />
       <FluidBackground />
       <Header />
-      
-      <main className="relative z-10">
+
+      <main id="main" tabIndex={-1} className="relative z-10 focus:outline-none">
         <Hero />
         <About />
         <GetToKnowMeBetter />
