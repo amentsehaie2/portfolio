@@ -36,11 +36,20 @@ export const Header = () => {
   }, [mobileMenuOpen]);
 
   useEffect(() => {
+    let frame = 0;
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        // setState bails out when the value is unchanged, so this only re-renders at the 20px threshold
+        setIsScrolled(window.scrollY > 20);
+      });
     };
     window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => {
+      if (frame) cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', handleScroll);
+    };
   }, []);
 
   useEffect(() => {

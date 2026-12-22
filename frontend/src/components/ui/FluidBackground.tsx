@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { CSSProperties } from 'react';
-import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
+import { motion, useReducedMotion, useTransform } from 'framer-motion';
+import { useScrollMotion } from '../../hooks/useScrollMotion';
 import { usePreferences } from '../../context/PreferencesContext';
 
 // Two renderers share the same wave shapes and colours:
@@ -177,7 +178,7 @@ const WavePath = ({ layer, animated, blendInPath }: { layer: Layer; animated: bo
 export const FluidBackground = () => {
   const { wavesPaused } = usePreferences();
   const reduceMotion = useReducedMotion();
-  const { scrollY } = useScroll();
+  const { scrollY } = useScrollMotion();
   const y = useTransform(scrollY, [0, 2000], [0, -300]);
   const [heavy, setHeavy] = useState(false);
   const heavySvg = useRef<SVGSVGElement>(null);
