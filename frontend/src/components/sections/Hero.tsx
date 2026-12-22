@@ -30,10 +30,11 @@ export const Hero = () => {
       className="relative min-h-screen flex flex-col items-center justify-center px-4 pt-20 pb-10 overflow-hidden z-10"
     >
       <div className="flex flex-col items-center text-center max-w-4xl w-full mt-12 md:mt-16">
-        {/* Profile Photo */}
+        {/* Profile Photo. This is the LCP element: the entrance only animates transform, never opacity,
+            so the photo is painted as soon as it has loaded. */}
         <motion.div
-          initial={{ scale: 0, opacity: 0 }}
-          animate={{ scale: 1, opacity: 1 }}
+          initial={{ scale: 0.6 }}
+          animate={{ scale: 1 }}
           transition={{ duration: 0.8, ease: 'easeOut' }}
           className="relative mb-8"
         >
@@ -46,6 +47,7 @@ export const Hero = () => {
               height={400}
               alt="Amen Tsehaie"
               decoding="async"
+              fetchPriority="high"
               className="w-full h-full object-cover"
             />
           </div>
