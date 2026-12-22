@@ -22,7 +22,7 @@ export const BlogIndex = () => {
       <main className="relative z-10 px-6 py-32 md:px-12">
         <div className="mx-auto max-w-6xl">
           <div className="max-w-4xl">
-            <p className="mb-4 text-sm uppercase tracking-[0.3em] text-primary">Amen Tsehaie / Blog</p>
+            <p className="mb-4 text-sm uppercase tracking-[0.3em] text-brand">Amen Tsehaie / Blog</p>
             <h1 className="max-w-3xl font-display text-5xl font-semibold leading-[1.02] tracking-tight md:text-7xl">The Self-Taught Audio Lab</h1>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-white/65">
               For self-taught guitarists, church sound volunteers and home-studio producers.
@@ -42,7 +42,7 @@ export const BlogIndex = () => {
                 <p className="mb-6 flex-grow leading-relaxed text-white/70">{post.metaDescription}</p>
                 <Link
                   to={`/blog/${post.slug}`}
-                  className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-primary px-5 py-3 font-medium text-primary transition-all duration-300 hover:bg-primary hover:text-[#0d0d0d] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-dark"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg border-2 border-primary px-5 py-3 font-medium text-brand transition-all duration-300 hover:bg-primary hover:text-[#0d0d0d] focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-dark"
                 >
                   Read post
                   <ArrowUpRight size={18} aria-hidden="true" />

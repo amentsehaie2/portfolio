@@ -7,13 +7,13 @@ export const About = () => {
       id: 'social',
       title: 'Strong Communicator',
       description: 'I communicate clearly, am open to feedback, and enjoy collaborating to achieve the best results.',
-      icon: <Users className="w-8 h-8 text-primary group-hover:text-white transition-colors" />,
+      icon: <Users className="w-8 h-8 text-brand group-hover:text-white transition-colors" />,
     },
     {
       id: 'goal-oriented',
       title: 'Goal-Oriented',
       description: 'Focused on the end result. I analyze problems thoroughly and work methodically towards the solution.',
-      icon: <Target className="w-8 h-8 text-secondary group-hover:text-white transition-colors" />,
+      icon: <Target className="w-8 h-8 text-brand-soft group-hover:text-white transition-colors" />,
     },
     {
       id: 'cooperative',
@@ -29,7 +29,7 @@ export const About = () => {
         
         <FadeIn direction="up" className="mb-16 md:mb-24 text-center md:text-left">
           <h2 className="text-3xl md:text-5xl font-light mb-4">
-            About <span className="font-semibold text-primary">Me</span>
+            About <span className="font-semibold text-brand">Me</span>
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-primary to-secondary mx-auto md:mx-0 rounded-full" />
         </FadeIn>

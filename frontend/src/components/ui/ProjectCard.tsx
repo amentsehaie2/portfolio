@@ -56,7 +56,7 @@ export const ProjectCard = ({
         <p className="text-white/70 mb-4 flex-grow">{description}</p>
         
         {outcomes && (
-          <p className="text-sm text-secondary mb-4 italic">"{outcomes}"</p>
+          <p className="text-sm text-brand-soft mb-4 italic">"{outcomes}"</p>
         )}
 
         <div className="flex flex-wrap gap-2 mb-6">

@@ -62,19 +62,19 @@ export const Contact = () => {
   };
 
   const inputBase =
-    'w-full bg-[#1a1a1a] border rounded-lg px-4 py-3 text-white placeholder-white/60 outline-none transition-all duration-300 focus:ring-1';
+    'w-full bg-dark-lighter border rounded-lg px-4 py-3 text-white placeholder-white/60 outline-none transition-all duration-300 focus:ring-1';
   const inputNormal = `${inputBase} border-white/10 focus:border-primary focus:ring-primary/30`;
   const inputError  = `${inputBase} border-red-500/70 focus:border-red-500 focus:ring-red-500/20`;
 
   return (
-    <section id="contact" className="relative z-10 py-24 px-4 bg-dark">
+    <section id="contact" className="relative z-10 py-24 px-4 bg-dark/90 md:bg-dark/80 md:backdrop-blur-sm">
       <div className="max-w-6xl mx-auto">
 
         {/* Heading */}
         <div className="mb-16 text-center md:text-left">
           <FadeIn direction="up">
             <h2 className="text-3xl md:text-5xl font-light mb-4">
-              Get In <span className="font-semibold text-primary">Touch with me</span>
+              Get In <span className="font-semibold text-brand">Touch with me</span>
             </h2>
             <div className="w-20 h-1 bg-gradient-to-r from-primary to-secondary mx-auto md:mx-0 rounded-full" />
           </FadeIn>
@@ -92,7 +92,7 @@ export const Contact = () => {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -20 }}
-                  className="flex flex-col items-center justify-center text-center h-full min-h-[340px] gap-5 border border-white/10 rounded-2xl p-8 bg-[#1a1a1a]/60"
+                  className="flex flex-col items-center justify-center text-center h-full min-h-[340px] gap-5 border border-white/10 rounded-2xl p-8 bg-dark-lighter/60"
                 >
                   <motion.div
                     initial={{ scale: 0 }}
@@ -105,7 +105,7 @@ export const Contact = () => {
                   <p className="text-white/60">Thanks for reaching out — I'll get back to you shortly.</p>
                   <button
                     onClick={() => setStatus('idle')}
-                    className="mt-2 text-sm text-primary hover:text-secondary underline underline-offset-4 transition-colors duration-300"
+                    className="mt-2 text-sm text-brand hover:text-brand-soft underline underline-offset-4 transition-colors duration-300"
                   >
                     Send another message
                   </button>
@@ -123,7 +123,7 @@ export const Contact = () => {
                   {/* Name */}
                   <div>
                     <label className="block text-sm text-white/60 mb-1.5" htmlFor="contact-name">
-                      Name <span className="text-primary">*</span>
+                      Name <span className="text-brand">*</span>
                     </label>
                     <input
                       id="contact-name"
@@ -143,7 +143,7 @@ export const Contact = () => {
                   {/* Email */}
                   <div>
                     <label className="block text-sm text-white/60 mb-1.5" htmlFor="contact-email">
-                      Email <span className="text-primary">*</span>
+                      Email <span className="text-brand">*</span>
                     </label>
                     <input
                       id="contact-email"
@@ -184,7 +184,7 @@ export const Contact = () => {
                   {/* Message */}
                   <div>
                     <label className="block text-sm text-white/60 mb-1.5" htmlFor="contact-message">
-                      Message <span className="text-primary">*</span>
+                      Message <span className="text-brand">*</span>
                     </label>
                     <textarea
                       id="contact-message"
@@ -268,12 +268,12 @@ export const Contact = () => {
 
               {/* Email */}
               <div className="flex items-center gap-4">
-                <div className="flex items-center justify-center w-10 h-10 rounded-full bg-primary/10 border border-primary/20 text-primary flex-shrink-0">
+                <div className="flex items-center justify-center w-10 h-10 rounded-full bg-primary/10 border border-primary/20 text-brand flex-shrink-0">
                   <Mail size={18} />
                 </div>
                 <a
                   href="mailto:amentsehaie2@gmail.com"
-                  className="text-white/80 hover:text-primary transition-colors duration-300 break-all"
+                  className="text-white/80 hover:text-brand transition-colors duration-300 break-all"
                 >
                   amentsehaie2@gmail.com
                 </a>

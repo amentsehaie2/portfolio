@@ -36,7 +36,7 @@ const CtaButton = ({ label, target }: { label: string; target: string }) => {
   return (
     <p className={`my-10 ${column}`}>
       {to ? (
-        <Link to={to} className={`${ctaClasses} border-primary bg-primary text-[#0d0d0d] hover:bg-transparent hover:text-primary`}>
+        <Link to={to} className={`${ctaClasses} border-primary bg-primary text-[#0d0d0d] hover:bg-transparent hover:text-brand`}>
           {label}
         </Link>
       ) : (
@@ -62,7 +62,7 @@ const isImageElement = (node: ReactNode): node is ReactElement<ElementProps> =>
 
 const buildComponents = (heroSrc: string | undefined): Components => ({
   h1: ({ children }) => (
-    <h1 className="mb-8 bg-gradient-to-br from-white via-[#c8e6ff] to-primary bg-clip-text font-display text-4xl font-semibold leading-[1.05] tracking-tight text-transparent md:text-6xl">
+    <h1 className="mb-8 bg-gradient-to-br from-white via-[rgb(var(--c-title-via))] to-primary bg-clip-text font-display text-4xl font-semibold leading-[1.05] tracking-tight text-transparent md:text-6xl">
       {children}
     </h1>
   ),
@@ -98,7 +98,7 @@ const buildComponents = (heroSrc: string | undefined): Components => ({
 
     // A paragraph that is only italic text is the lead line under the title.
     if (parts.length === 1 && isValidElement(parts[0]) && parts[0].type === 'em') {
-      return <p className="mb-14 max-w-3xl font-display text-xl italic leading-snug text-secondary/90 md:text-2xl">{children}</p>;
+      return <p className="mb-14 max-w-3xl font-display text-xl italic leading-snug text-brand-soft/90 md:text-2xl">{children}</p>;
     }
 
     return <p className={`my-5 text-[17px] leading-[1.75] text-white/80 ${column}`}>{children}</p>;
@@ -116,7 +116,7 @@ const buildComponents = (heroSrc: string | undefined): Components => ({
     if (allLead && items.every((item) => toText(first(item)).trim().endsWith(':'))) {
       return (
         <ul
-          className={`my-8 list-none divide-y divide-white/10 border-y border-white/10 text-[17px] leading-[1.7] text-white/80 [&>li]:py-4 [&_strong]:mb-1 [&_strong]:block [&_strong]:font-mono [&_strong]:text-sm [&_strong]:font-bold [&_strong]:uppercase [&_strong]:tracking-wider [&_strong]:text-secondary ${column}`}
+          className={`my-8 list-none divide-y divide-white/10 border-y border-white/10 text-[17px] leading-[1.7] text-white/80 [&>li]:py-4 [&_strong]:mb-1 [&_strong]:block [&_strong]:font-mono [&_strong]:text-sm [&_strong]:font-bold [&_strong]:uppercase [&_strong]:tracking-wider [&_strong]:text-brand-soft ${column}`}
         >
           {children}
         </ul>
@@ -124,7 +124,7 @@ const buildComponents = (heroSrc: string | undefined): Components => ({
     }
     if (allLead) {
       return (
-        <ul className="my-10 grid list-none gap-4 text-[16px] leading-[1.65] text-white/75 sm:grid-cols-2 [&>li]:rounded-xl [&>li]:border [&>li]:border-primary/25 [&>li]:bg-[#162840]/50 [&>li]:p-6 [&_strong]:mb-2 [&_strong]:block [&_strong]:font-display [&_strong]:text-xl [&_strong]:font-semibold [&_strong]:leading-snug [&_strong]:text-white">
+        <ul className="my-10 grid list-none gap-4 text-[16px] leading-[1.65] text-white/75 sm:grid-cols-2 [&>li]:rounded-xl [&>li]:border [&>li]:border-primary/25 [&>li]:bg-primary/10 [&>li]:p-6 [&_strong]:mb-2 [&_strong]:block [&_strong]:font-display [&_strong]:text-xl [&_strong]:font-semibold [&_strong]:leading-snug [&_strong]:text-white">
           {children}
         </ul>
       );
@@ -135,14 +135,14 @@ const buildComponents = (heroSrc: string | undefined): Components => ({
     <ol className={`my-5 list-decimal space-y-2 pl-6 text-[17px] leading-[1.75] text-white/80 ${column}`}>{children}</ol>
   ),
   blockquote: ({ children }) => (
-    <blockquote className="key-quote my-20 w-full max-w-4xl border-t-2 border-primary/70 pt-8 font-display text-3xl font-medium italic leading-[1.12] tracking-tight text-white md:text-5xl [&_strong]:font-medium [&_strong]:text-secondary">
+    <blockquote className="key-quote my-20 w-full max-w-4xl border-t-2 border-primary/70 pt-8 font-display text-3xl font-medium italic leading-[1.12] tracking-tight text-white md:text-5xl [&_strong]:font-medium [&_strong]:text-brand-soft">
       {children}
     </blockquote>
   ),
   hr: () => <hr className="my-12 border-white/10" />,
   strong: Strong,
   a: ({ href = '', children }) => {
-    const cls = 'text-secondary underline underline-offset-2 hover:text-white';
+    const cls = 'text-brand-soft underline underline-offset-2 hover:text-white';
     if (href.startsWith('/')) {
       return (
         <Link to={href} className={cls}>

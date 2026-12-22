@@ -81,13 +81,13 @@ export const Hero = () => {
           </Button>
           
           <div className="flex items-center gap-4">
-            <a href="https://github.com/amentsehaie2" target="_blank" rel="noreferrer" aria-label="GitHub profile (opens in a new tab)" className="text-white/70 hover:text-primary transition-colors hover:scale-110 transform duration-300 p-2">
+            <a href="https://github.com/amentsehaie2" target="_blank" rel="noreferrer" aria-label="GitHub profile (opens in a new tab)" className="text-white/70 hover:text-brand transition-colors hover:scale-110 transform duration-300 p-2">
               <Github size={24} aria-hidden="true" />
             </a>
-            <a href="https://www.linkedin.com/in/amen-tsehaie-158a80274/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile (opens in a new tab)" className="text-white/70 hover:text-primary transition-colors hover:scale-110 transform duration-300 p-2">
+            <a href="https://www.linkedin.com/in/amen-tsehaie-158a80274/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile (opens in a new tab)" className="text-white/70 hover:text-brand transition-colors hover:scale-110 transform duration-300 p-2">
               <Linkedin size={24} aria-hidden="true" />
             </a>
-            <button onClick={scrollToContact} aria-label="Go to the contact form" className="text-white/70 hover:text-primary transition-colors hover:scale-110 transform duration-300 p-2">
+            <button onClick={scrollToContact} aria-label="Go to the contact form" className="text-white/70 hover:text-brand transition-colors hover:scale-110 transform duration-300 p-2">
               <Mail size={24} aria-hidden="true" />
             </button>
           </div>

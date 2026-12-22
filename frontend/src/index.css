@@ -8,8 +8,74 @@
 @tailwind utilities;
 
 @layer base {
+  /* Dark is the default theme; [data-theme='light'] is set on <html> by the inline script in index.html
+     and by PreferencesProvider. Colours are space-separated RGB so Tailwind opacity modifiers keep working. */
+  :root,
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    --c-fg: 255 255 255;
+    --c-bg: 13 13 13;
+    --c-surface: 26 26 26;
+    --c-brand: 0 153 255;
+    --c-brand-soft: 0 212 255;
+    --c-prose-accent: 110 184 255;
+    --c-title-via: 200 230 255;
+
+    /* Fluid background */
+    --wave-bg: 0 0 0;
+    --wave-edge: #000000;
+    --wave-s1: #002266;
+    --wave-s2: #0044aa;
+    --wave-mid: #00d4ff;
+    --wave-core1: #0066cc;
+    --wave-core2: #cceeff;
+    --wave-core3: #00ffff;
+    --wave-blend: screen;
+    --wave-blend-add: plus-lighter;
+    --wave-opacity: 1;
+  }
+
+  :root[data-theme='light'] {
+    color-scheme: light;
+    --c-fg: 13 13 13;
+    --c-bg: 245 248 252;
+    --c-surface: 255 255 255;
+    /* Darker blues for text: #0099ff on white is only ~3:1, #0066cc is ~5.6:1. Backgrounds keep #0099ff. */
+    --c-brand: 0 102 204;
+    --c-brand-soft: 0 112 160;
+    --c-prose-accent: 0 102 204;
+    --c-title-via: 0 102 204;
+
+    --wave-bg: 235 243 252;
+    --wave-edge: #ebf3fc;
+    --wave-s1: #8fc3f7;
+    --wave-s2: #5aa4ec;
+    --wave-mid: #38b6ff;
+    --wave-core1: #4aa3ee;
+    --wave-core2: #1a8cff;
+    --wave-core3: #00a6ff;
+    --wave-blend: normal;
+    --wave-blend-add: normal;
+    --wave-opacity: 0.55;
+  }
+
   body {
     @apply bg-dark text-white font-sans antialiased;
+  }
+}
+
+/* Brief colour fade while the theme switches (added by PreferencesProvider for ~400 ms). */
+@media (prefers-reduced-motion: no-preference) {
+  html.theme-transition,
+  html.theme-transition *,
+  html.theme-transition *::before,
+  html.theme-transition *::after {
+    transition:
+      background-color 350ms ease,
+      border-color 350ms ease,
+      color 350ms ease,
+      fill 350ms ease,
+      stroke 350ms ease !important;
   }
 }
 
@@ -17,6 +83,30 @@
   html {
     scroll-behavior: auto !important;
   }
+}
+
+/* Lite fluid background (phones and touch devices): each blurred layer is rasterised once and only
+   its transform animates, so it runs on the compositor instead of re-blurring every frame. */
+@keyframes wave-drift-a {
+  from { transform: translate3d(-3%, 0, 0) scaleY(1); }
+  to { transform: translate3d(3%, -2%, 0) scaleY(1.08); }
+}
+@keyframes wave-drift-b {
+  from { transform: translate3d(3%, -1%, 0) scaleY(1.06); }
+  to { transform: translate3d(-3%, 2%, 0) scaleY(0.94); }
+}
+@keyframes wave-drift-c {
+  from { transform: translate3d(-2%, 2%, 0) scaleY(0.96); }
+  to { transform: translate3d(4%, -2%, 0) scaleY(1.1); }
+}
+.wave-lite {
+  will-change: transform;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+.waves-paused .wave-lite {
+  animation-play-state: paused;
 }
 
 @layer components {
@@ -38,7 +128,7 @@
     font-weight: 700;
     line-height: 0.85;
     color: transparent;
-    -webkit-text-stroke: 1px rgba(110, 184, 255, 0.55);
+    -webkit-text-stroke: 1px rgb(var(--c-prose-accent) / 0.55);
   }
 
   .blog-prose h2 + p::first-letter {
@@ -48,7 +138,7 @@
     font-size: 4.4rem;
     font-weight: 700;
     line-height: 0.75;
-    color: #6eb8ff;
+    color: rgb(var(--c-prose-accent));
   }
 
   .blog-prose .key-quote p {
@@ -62,4 +152,9 @@
     margin-left: auto;
     text-align: right;
   }
+}
+
+/* The logo is a white mark: invert it on the light theme (keeps a soft shadow instead of the white glow). */
+:root[data-theme='light'] .theme-logo {
+  filter: invert(1) drop-shadow(0 0 10px rgba(0, 0, 0, 0.12));
 }

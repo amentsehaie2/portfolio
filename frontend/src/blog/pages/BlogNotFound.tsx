@@ -17,7 +17,7 @@ export const BlogNotFound = ({ seo = true }: { seo?: boolean }) => (
 
     <main className="relative z-10 min-h-screen px-6 py-32 md:px-12">
       <div className="mx-auto max-w-3xl">
-        <p className="mb-4 text-sm uppercase tracking-[0.3em] text-primary">404</p>
+        <p className="mb-4 text-sm uppercase tracking-[0.3em] text-brand">404</p>
         <h1 className="text-4xl font-light leading-tight md:text-6xl">Page not found</h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/65">
           This page does not exist. Head back to the blog to keep reading.

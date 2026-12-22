@@ -1,6 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
+    <!-- Apply the saved theme before first paint so there is no flash of the wrong theme -->
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+      } catch (e) {}
+    </script>
+    <meta name="theme-color" content="#0d0d0d" />
     <!-- Google tag (Google Analytics 4) -->
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KBQNK9QS"></script>
     <script>

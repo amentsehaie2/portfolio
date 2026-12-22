@@ -43,7 +43,7 @@ export const BlogPostPage = () => {
             </ol>
           </nav>
 
-          <p className="mb-6 font-mono text-xs uppercase tracking-[0.25em] text-primary">
+          <p className="mb-6 font-mono text-xs uppercase tracking-[0.25em] text-brand">
             {post.readingTime}
             <span aria-hidden="true"> · </span>
             By Amen Tsehaie
@@ -52,7 +52,7 @@ export const BlogPostPage = () => {
           <MarkdownBody content={post.content} />
 
           <p className="mt-20 font-mono text-sm md:ml-[8%]">
-            <Link to="/blog" className="text-secondary underline underline-offset-4 hover:text-white">
+            <Link to="/blog" className="text-brand-soft underline underline-offset-4 hover:text-white">
               &larr; Back to all posts
             </Link>
           </p>

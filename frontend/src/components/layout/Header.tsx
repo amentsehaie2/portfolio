@@ -4,6 +4,7 @@ import { Menu, X } from 'lucide-react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import logoImage from '../../assets/images/logo2.png';
 import { scrollBehavior } from '../../lib/motion';
+import { SiteControls } from '../ui/SiteControls';
 
 const LEFT_LINKS = [
   { name: 'About', href: '#about' },
@@ -100,8 +101,8 @@ export const Header = () => {
           transition={{ duration: 0.5, ease: 'easeOut' }}
           className={`pointer-events-auto transition-[padding,background-color,border-color,box-shadow] duration-300 w-full max-w-4xl rounded-full ${
             isScrolled 
-              ? 'py-3 bg-[#0a0a0a]/90 md:bg-[#0a0a0a]/60 md:backdrop-blur-md border border-white/10 shadow-[0_8px_32px_rgba(0,153,255,0.1)]' 
-              : 'py-4 bg-[#0a0a0a]/70 md:bg-[#0a0a0a]/20 md:backdrop-blur-sm border border-white/5'
+              ? 'py-3 bg-dark/90 md:bg-dark/60 md:backdrop-blur-md border border-white/10 shadow-[0_8px_32px_rgba(0,153,255,0.1)]' 
+              : 'py-4 bg-dark/70 md:bg-dark/20 md:backdrop-blur-sm border border-white/5'
           }`}
         >
           <div className="px-6 md:px-12 flex items-center justify-between relative h-12">
@@ -113,7 +114,7 @@ export const Header = () => {
               className="md:hidden flex items-center justify-center w-11 h-11 rounded-lg bg-transparent"
               aria-label="Home"
             >
-              <img src={logoImage} alt="Amen Tsehaie logo" className="w-9 h-9 object-contain scale-[1.38] drop-shadow-[0_0_12px_rgba(255,255,255,0.18)]" />
+              <img src={logoImage} alt="Amen Tsehaie logo" className="theme-logo w-9 h-9 object-contain scale-[1.38] drop-shadow-[0_0_12px_rgba(255,255,255,0.18)]" />
             </a>
             
             {/* Desktop Left Nav */}
@@ -138,7 +139,7 @@ export const Header = () => {
               className="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 items-center justify-center w-14 h-14 rounded-[14px] bg-transparent hover:scale-110 transition-transform duration-300"
               aria-label="Home"
             >
-              <img src={logoImage} alt="Amen Tsehaie logo" className="w-11 h-11 object-contain scale-[1.38] drop-shadow-[0_0_14px_rgba(255,255,255,0.18)]" />
+              <img src={logoImage} alt="Amen Tsehaie logo" className="theme-logo w-11 h-11 object-contain scale-[1.38] drop-shadow-[0_0_14px_rgba(255,255,255,0.18)]" />
             </a>
 
             {/* Desktop Right Nav */}
@@ -156,20 +157,26 @@ export const Header = () => {
               ))}
             </nav>
 
-            {/* Mobile Toggle (right edge) */}
-            <button
-              ref={menuButtonRef}
-              className="md:hidden text-white z-50 focus:outline-none"
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
-              aria-expanded={mobileMenuOpen}
-              aria-controls="mobile-menu"
-            >
-              {mobileMenuOpen ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
-            </button>
+            {/* Right edge: display + motion controls (inside the pill below 1280px) and the mobile menu toggle */}
+            <div className="flex items-center gap-3">
+              <SiteControls className="flex md:absolute md:right-4 md:top-1/2 md:-translate-y-1/2 xl:hidden" />
+              <button
+                ref={menuButtonRef}
+                className="md:hidden text-white z-50 focus:outline-none"
+                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
+                aria-expanded={mobileMenuOpen}
+                aria-controls="mobile-menu"
+              >
+                {mobileMenuOpen ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
+              </button>
+            </div>
           </div>
         </motion.header>
       </div>
+
+      {/* Wide screens: controls sit in the top-right corner of the page, outside the nav pill */}
+      <SiteControls className="fixed right-6 top-[42px] z-[60] hidden xl:flex" />
 
       {/* Mobile Menu Overlay */}
       <AnimatePresence>
@@ -191,7 +198,7 @@ export const Header = () => {
                   key={link.name}
                   href={link.href}
                   onClick={(e) => scrollToSection(e, link.href)}
-                  className="text-3xl font-light text-white hover:text-primary transition-colors duration-300"
+                  className="text-3xl font-light text-white hover:text-brand transition-colors duration-300"
                 >
                   {link.name}
                 </motion.a>

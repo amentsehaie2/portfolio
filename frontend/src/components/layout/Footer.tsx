@@ -29,7 +29,7 @@ export const Footer = () => {
 
           {/* Logo */}
           <div className="flex items-center justify-center w-12 h-12 rounded-[10px] bg-transparent select-none flex-shrink-0">
-            <img src={logoImage} alt="Amen Tsehaie logo" className="w-10 h-10 object-contain scale-[1.38] drop-shadow-[0_0_14px_rgba(255,255,255,0.18)]" />
+            <img src={logoImage} alt="Amen Tsehaie logo" className="theme-logo w-10 h-10 object-contain scale-[1.38] drop-shadow-[0_0_14px_rgba(255,255,255,0.18)]" />
           </div>
 
           {/* Social icons */}
@@ -41,7 +41,7 @@ export const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`${link.label} (opens in a new tab)`}
-                className="flex items-center justify-center w-9 h-9 rounded-full bg-white/5 border border-white/10 text-white/50 hover:bg-primary/10 hover:border-primary/30 hover:text-primary transition-all duration-300"
+                className="flex items-center justify-center w-9 h-9 rounded-full bg-white/5 border border-white/10 text-white/50 hover:bg-primary/10 hover:border-primary/30 hover:text-brand transition-all duration-300"
               >
                 {link.icon}
               </a>
@@ -59,7 +59,7 @@ export const Footer = () => {
             <Link
               to="/"
               aria-label="Back to home"
-              className="flex items-center gap-2 text-xs text-white/60 hover:text-primary transition-colors duration-300 group"
+              className="flex items-center gap-2 text-xs text-white/60 hover:text-brand transition-colors duration-300 group"
             >
               <ArrowLeft size={14} aria-hidden="true" className="group-hover:-translate-x-0.5 transition-transform duration-300" />
               Back to home
@@ -68,7 +68,7 @@ export const Footer = () => {
             <button
               onClick={scrollToTop}
               aria-label="Back to top"
-              className="flex items-center gap-2 text-xs text-white/60 hover:text-primary transition-colors duration-300 group"
+              className="flex items-center gap-2 text-xs text-white/60 hover:text-brand transition-colors duration-300 group"
             >
               <ArrowUp size={14} aria-hidden="true" className="group-hover:-translate-y-0.5 transition-transform duration-300" />
               Back to top

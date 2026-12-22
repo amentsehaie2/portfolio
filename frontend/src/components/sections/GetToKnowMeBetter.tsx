@@ -21,9 +21,9 @@ export const GetToKnowMeBetter = () => {
 
         <FadeIn direction="left" delay={0.15}>
           <div className="max-w-xl">
-            <p className="mb-4 text-sm uppercase tracking-[0.3em] text-primary">Beyond the portfolio</p>
+            <p className="mb-4 text-sm uppercase tracking-[0.3em] text-brand">Beyond the portfolio</p>
             <h2 className="mb-5 text-3xl font-light md:text-5xl">
-              Get to know me <span className="font-semibold text-primary">better</span>
+              Get to know me <span className="font-semibold text-brand">better</span>
             </h2>
             <p className="text-lg leading-relaxed text-white/65">
               Discover the lessons, ideas, and experiences behind my development, home recording, guitar, and audio work.
